@@ -1,0 +1,2194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>DIY CPD Course: Sponsor Salary Compliance, The 1/12th Rule & SW 14.3B | IRS HR</title>
+    <meta name="description" content="Free practical DIY CPD course for UK Sponsor Licence holders by IRS HR. Master the Home Office 1/12th salary rule, Treal Care [2026] EWCA Civ 1420, fluctuating shifts (SW 14.3A/14.3B), avoid common CoS mistakes, and earn your Certificate of Completion.">
+    <meta name="keywords" content="IRS HR DIY course, Sponsor Licence CPD course, Home Office 1/12th salary rule, Treal Care judgment, SW 14.3B compliance, fluctuating shifts CoS, UKVI sponsor duties training">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <link href="header/header.css?update=0079" rel="stylesheet">
+    <link rel="shortcut icon" href="assets/images/favicon.webp">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- !-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T8ZKXHXF1K"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-T8ZKXHXF1K');
+    </script>
+    <!-- UPDATED: Using specific UMD version of Chart.js for better browser compatibility -->
+
+    <!-- Google Fonts: Inter & Playfair Display (for Certificate elegance) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+
+    <!-- Structured Data for Course SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Course",
+      "name": "Practical DIY Course: CoS Salary Rules, The 1/12th Rule & Uneven Shifts (2026 Edition)",
+      "description": "Self-paced practical compliance course for UK Sponsor Licence holders covering the Home Office 1/12th salary rule, Treal Care [2026] EWCA Civ 1420, SW 14.3A/14.3B, and preventing mandatory revocation.",
+      "provider": {
+        "@type": "Organization",
+        "name": "IRS HR",
+        "sameAs": "https://irshr.co.uk"
+      }
+    }
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            gold: '#C9A227',
+                            gold_bright: '#D4AF37',
+                            gold_light: '#FBF6E8',
+                            gold_border: '#EAD79B',
+                            gold_dark: '#9E7B16',
+                            dark: '#141413',
+                            slate: '#232321',
+                            ivory: '#FAF9F5'
+                        }
+                    },
+                    boxShadow: {
+                        'gold': '0 10px 25px -5px rgba(201, 162, 39, 0.35)',
+                        'soft': '0 14px 36px -10px rgba(20, 20, 19, 0.07)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html {
+    scroll-behavior: smooth;
+}
+
+#assessment {
+    scroll-margin-top: 120px;
+}
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .hero-bg {
+            background-color: #111827;
+            background-image: radial-gradient(#374151 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        .text-shadow {
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .alert-pattern {
+            background-image: repeating-linear-gradient(45deg, rgba(0, 0, 0, 0.2) 0, rgba(0, 0, 0, 0.2) 10px, transparent 10px, transparent 20px);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #b91c1c 0%, #1e3a8a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-pattern {
+            background-color: #ffffff;
+            background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        .py-50 {
+            padding-top: 100px;
+            padding-bottom: 100px;
+        }::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #FAF9F5; }
+        ::-webkit-scrollbar-thumb { background: #C9A227; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #9E7B16; }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #D4AF37 0%, #F5E6B3 50%, #C9A227 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Print Styles: Only Print the Generated Certificate Cleanly */
+        @media print {
+            body * { visibility: hidden !important; }
+            #printableCertificate, #printableCertificate * { visibility: visible !important; }
+            #printableCertificate {
+                position: fixed !important;
+                left: 0 !important;
+                top: 0 !important;
+                width: 100% !important;
+                margin: 0 !important;
+                padding: 32px !important;
+                box-shadow: none !important;
+                background: #FFFFFF !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Bottom Popup Banner -->
+    <div id="bottomPopup" class="popup-banner shadow">
+        <div class="container d-flex align-items-center justify-content-between flex-wrap gap-3">
+
+            <!-- Text Content -->
+            <div class="popup-text">
+                <h5 class="mb-1">Get Home Office Clarity When You Need It </h5>
+                <a href="https://meet.brevo.com/irsdemo/intro" target="_blank">
+                    <p class="mb-0 sp-txt">
+                        👉 Join our daily demo any day to discover a simpler, safer way to manage HR Home Office, and
+                        sponsor duties.
+                    </p>
+                </a>
+
+                <p>Ps: For immediate help, Call our Sponsor Helpline now <a href="tel:0333 577 4771">0333 577
+                        4771</a></p>
+
+            </div>
+
+            <!-- Close Button -->
+            <button type="button" class="popup-close" onclick="closePopup()">×</button>
+
+        </div>
+    </div>
+   
+    <div class="top__bar">
+        <p class="m-auto mb-0 text-center">We are part of International
+            Recruitment Solutions. <a href="https://irslimited.co.uk/" target="_blank">Click</a>
+            to learn how IRS helps your business thrive</p>
+    </div>
+    <!-- main header -->
+    <header class="main-header z-50">
+        <div class="auto-container">
+            <!-- header-top -->
+            <div class="hidden md:flex header-top z-50">
+
+                <div class="top-inner clearfix">
+                    <div class="left-column pull-left">
+                        <ul class="info-list clearfix">
+                            <li><i class="fas fa-phone-square"></i><a href="tel:0333 577 4771">0333 577 4771</a></li>
+                            <li><i class="fas fa-envelope"></i><a
+                                    href="mailto:care@irslimited.co.uk">care@irslimited.co.uk</a></li>
+                        </ul>
+                    </div>
+                    <div class="right-column pull-right">
+                        <ul class="social-links clearfix">
+                            <li><a href="https://www.linkedin.com/company/irs-limited"
+                                    aria-label="Follow us on LinkedIn"><i class="fab fa-linkedin"></i></a></li>
+                            <li><a href="https://www.youtube.com/@SponsorComplianceMadeEasy"
+                                    aria-label="Follow us on Youtube"><i class="fab fa-youtube"></i></a>
+                            </li>
+                        </ul>
+                        <div class="btn-box"><a href="https://app.irshr.co.uk/register" target="_blank">Sign up for IRS
+                                HR</a></div>
+                        <div class="btn-box gold"><a href="https://app.irshr.co.uk/login">Login</a></div>
+                    </div>
+                </div>
+            </div>
+            <!-- header-lower -->
+
+
+        </div>
+
+        <!--sticky Header-->
+        <div class="sticky-header z-50">
+            <div class="auto-container">
+                <div class="outer-box clearfix">
+                    <div class="logo-box pull-left">
+                        <figure class="logo"><a href="index.html"><img src="assets/images/logo.webp" alt=""></a>
+                        </figure>
+                    </div>
+                    <div class="menu-area clearfix pull-right">
+                        <nav class="main-menu clearfix">
+                            <!--Keep This Empty / Menu will come through Javascript-->
+                        </nav>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- main-header end -->
+
+    <!-- Mobile Menu  -->
+    <div class="mobile-menu">
+        <div class="menu-backdrop"></div>
+        <div class="close-btn"><i class="fas fa-times"></i></div>
+
+        <nav class="menu-box">
+            <div class="nav-logo"><a href="index.html"><img src="assets/images/logo.webp" alt="" title=""></a></div>
+            <div class="menu-outer"><!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header-->
+            </div>
+            <div class="contact-info">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li> Second Floor, 189 Brompton Road, Next to Harrods, Knightsbridge London, SW3 1NE</li>
+                    <li><a href="tel:0333 577 4771">0333 577 4771</a></li>
+                    <li><a href="mailto:care@irslimited.co.uk">care@irslimited.co.uk</a></li>
+                </ul>
+                <a href="https://www.linkedin.com/company/irs-limited" target="_blank"
+                    class="inline-flex items-center mt-2 text-white hover:text-gray-300">
+                    <i class="fab fa-linkedin text-xl mr-2"></i>
+                </a>
+                <a href="https://www.youtube.com/@SponsorComplianceMadeEasy" target="_blank"
+                    class="inline-flex items-center mt-2 text-white hover:text-gray-300">
+                    <i class="fab fa-youtube text-xl mr-2"></i>
+                </a>
+            </div>
+
+        </nav>
+    </div><!-- End Mobile Menu -->
+
+    <div id="navbar" class="sticky top-0  duration-300 z-50">
+        <nav class="auto-container mx-auto px-4 sm:px-6 lg:px-4">
+            <div class="flex items-center h-24  justify-between md:justify-start">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="index.html">
+                        <img src="assets/images/logo.webp" alt="Logo" class="h-20 w-auto">
+                    </a>
+                </div>
+
+                <!-- Desktop Nav -->
+                <div class="hidden lg:flex items-center ml-105">
+                    <a href="index.html" class="text-gray-500 hover:text-[#49b280] font-medium text-sm">Home</a>
+                    <div class="relative group">
+                        <a href="benefits.html"
+                            class="text-gray-500 hover:text-[#49b280] font-medium text-sm">Benefits</a>
+                        <div
+                            class="absolute right-[-15em] top-full mt-8 w-[940px] bg-[#ffffff] text-white  shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-999 mega-menu knowledge-hub">
+                            <div class="grid grid-cols-3 gap-8">
+                                <div>
+                                    <ul class="space-y-2 text-sm text-gray-300">
+                                        <li><a class="hover:text-[#49b280]"
+                                                href="24-7-hr-compliance-home-office.html">24x7 HR Home Office
+                                                compliance</a></li>
+                                        <li><a class="hover:text-[#49b280]" href="monitor-your-migrants.html">Monitor
+                                                Your Migrants</a></li>
+                                        <li><a class="hover:text-[#49b280]" href="visa-expiry-alerts.html">Visa Expiry
+                                                Alerts</a></li>
+                                        <li><a class="hover:text-[#49b280]"
+                                                href="right-to-work-digital-records.html">RTW Digital records</a></li>
+                                        <li><a class="hover:text-[#49b280]"
+                                                href="migrants-leave-and-absence-management.html">Leave and absence
+                                                management</a></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <ul class="space-y-2 text-sm text-gray-300">
+                                        <li><a class="hover:text-white"
+                                                href="tailored-policies-home-office-compliance.html">Tailored Policies
+                                                for Home Office compliance</a></li>
+                                        <li><a class="hover:text-white" href="home-office-guidance.html">Home Office
+                                                Guidance</a></li>
+                                        <li><a class="hover:text-white" href="50-sponsored-employee-checklist.html">50+
+                                                Sponsored Employee Checklist</a></li>
+                                        <li><a class="hover:text-white"
+                                                href="100-sponsored-employee-staff-records.html">100+ Sponsored Employee
+                                                Staff Records</a></li>
+                                        <li><a class="hover:text-white"
+                                                href="fast-track-home-office-compliance-onboarding.html">Fast Track Home
+                                                Office Compliance Onboarding</a></li>
+                                    </ul>
+                                </div>
+
+
+                                <!-- Column 3 -->
+                                <div>
+                                    <ul class="space-y-2 text-sm text-gray-300">
+                                        <li><a class="hover:text-white" href="cos-success-strategy.html">CoS Success
+                                                Strategy</a></li>
+                                        <li><a class="hover:text-white"
+                                                href="monthly-home-office-mock-audits.html">Monthly Home Office Mock
+                                                Audits</a></li>
+                                        <li><a class="hover:text-white"
+                                                href="level-7-hr-compliance-success-manager.html">Level 7 HR Compliance
+                                                Success manager</a></li>
+                                        <li><a class="hover:text-white" href="panel-of-solicitors.html">Panel of
+                                                Solicitors</a></li>
+                                        <li><a class="hover:text-white" href="after-sales-support.html"
+                                                target="_blank">After Sales Support</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="calculate-your-savings.html"
+                        class="text-gray-500 hover:text-[#49b280] font-medium text-sm">Pricing</a>
+                    <div class="relative group">
+                        <a href="" class="text-gray-500 hover:text-[#49b280] font-medium text-sm">Businesses</a>
+                        <div
+                            class="absolute top-full mt-4 w-64 bg-[#ffffff] text-black  shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-999">
+                            <ul class="divide-y divide-gray-700">
+                                <li><a href="care.html"
+                                        class="block px-6 py-4 text-sm text-black hover:text-white hover:bg-[#49b280]">Health
+                                        And Social Care Providers</a></li>
+                                <li><a href="construction.html"
+                                        class="block px-6 py-4 text-sm text-black hover:text-white hover:bg-[#49b280]">Construction</a>
+                                </li>
+                                <li><a href="it.html"
+                                        class="block px-6 py-4 text-sm text-black hover:text-white hover:bg-[#49b280]">IT</a>
+                                </li>
+                                <li><a href="fintech.html"
+                                        class="block px-6 py-4 text-sm text-black hover:text-white hover:bg-[#49b280]">Fintech</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="about.html" class="text-gray-500 hover:text-[#49b280] font-medium text-sm">About Us</a>
+                    <div class="relative group current">
+                        <a href="knowledge-hub.html"
+                            class="text-gray-500 hover:text-[#49b280] font-medium text-sm">Knowledge hub</a>
+                        <div
+                            class="absolute right-[-15em] top-full mt-8 w-[940px] bg-[#ffffff] text-white  shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-999 mega-menu">
+                            <div class="grid grid-cols-3 gap-8">
+                                <div>
+                                    <a href="blogs.html">
+                                        <h5 class="font-bold text-black mb-3">Blogs</h5>
+                                    </a>
+                                    <ul class="space-y-2 text-sm text-gray-300">
+                                        <li><a href="is-your-car-home-hr-ready-for-the-home-office-audit.html"
+                                                class="hover:text-[#49b280]">Is Your Care Home's HR Ready for a Home
+                                                Office Audit?</a></li>
+                                        <li><a href="drowning-in-paperwork-how-to-streamline-your-care-agencys-hr-and-stay-compliant.html"
+                                                class="hover:text-[#49b280]">Drowning in Paperwork?</a></li>
+                                        <li><a href="navigating-the-maze-of-sponsor-licence-compliance-are-you-monitoring-your-migrant-workers-correctly.html"
+                                                class="hover:text-[#49b280]">Navigating the Maze of Sponsor Licence
+                                                Compliance</a></li>
+                                        <li><a href="how-hr-software-secures-a-rating-and-boosts-cos-allocation.html"
+                                                class="hover:text-[#49b280]"> How Your HR Software Can Secure Your
+                                                A-Rating and Boost Your CoS Allocation?</a></li>
+                                        <li><a href="over-50-sponsor-licence-checks-and-counting-are-you-missing-a-critical-step.html"
+                                                class="hover:text-[#49b280]">Over 50 Sponsor Licence Checks and
+                                                Counting</a></li>
+                                        <li><a href="navigating-pain-points-for-sponsor-licence-holders.html"
+                                                class="hover:text-[#49b280]">The Key
+                                                Pain Points for UK Sponsor Licence Holders</a></li>
+                                        <li><a href="home-office-updates-immigration-rules.html"
+                                                class="hover:text-[#49b280]">Home Office updates Immigration Rules</a>
+                                        </li>
+                                        <li><a href="immigration-skills-charge-price-increase.html"
+                                                class="hover:text-[#49b280]">6 Weeks to Act Before 32% Immigration
+                                                Skills Charge Increase</a></li>
+                                        <li><a href="home-office-panic-to-readiness.html"
+                                                class="hover:text-[#49b280]">From Home Office Panic to Home-Office
+                                                Readiness in 3 Hours</a></li>
+                                        <li><a href="home-office-licence-enforcement.html"
+                                                class="hover:text-[#49b280]">Home Office Licence Enforcement</a></li>
+                                        <li><a href="golden-record-sponsor-licence.html"
+                                                class="hover:text-[#49b280]">Golden Record for Sponsor Licence</a></li>
+                                        <li><a href="home-office-sms-phishing-scams.html" class="hover:text-[#49b280]">
+                                                Home Office SMS Phishing Scams</a></li>
+                                        <li class=""><a href="2026-dangerous-year-sponsor-licence-holders.html"
+                                                class="hover:text-[#49b280]">
+                                                2026 - The most dangerous year for Sponsor Licence holders</a></li>
+                                        <li class=""><a href="2026-sponsor-license-compliance-update.html"
+                                                class="hover:text-[#49b280]">
+                                                The 2026 Sponsor Licence Compliance Update</a></li>
+
+                                    </ul>
+                                </div>
+                                <div>
+                                    <a href="resources-for-businesses.html">
+                                        <h5 class="font-bold text-black mb-3">Resources for Businesses</h5>
+                                    </a>
+                                    <ul class="space-y-2 text-sm text-gray-300">
+                                        <!-- <li><a href="event.html" class="hover:text-white">Attend Cardiff Event to Safeguard your Sponsor Licence</a></li> -->
+                                        <li><a href="sponsor-compliance-knowledge-series.html"
+                                                class="hover:text-white">Sponsor Compliance Knowledge series</a></li>
+                                        <li><a href="product-showcase.html" class="hover:text-white">IRS HR Product
+                                                Showcase</a></li>
+                                        <li><a href="all-in-one-sponsor-compliance-software.html"
+                                                class="hover:text-white">All in One Sponsor Compliance Software</a></li>
+                                        <li class=""><a href="HomeOffice-HMRC-Data-matching-from-april-2026.html"
+                                                class="hover:text-white">Home Office HMRC Data Matching from April
+                                                2026</a></li>
+                                        <li class=""><a href="sponsor-licence-revocation-risk.html"
+                                                class="hover:text-white">Sponsor Licence Revocation Risk</a></li>
+                                        <li><a href="guide-right-to-work-checks.html" class="hover:text-white">Your
+                                                Guide
+                                                to Conducting Right to Work Checks</a></li>
+                                        <li><a href="sponsor-license-compliance-pitfalls.html"
+                                                class="hover:text-white">Your ultimate guide
+                                                to Sponsor Licence Compliance pitfalls</a></li>
+                                        <li><a href="guide-to-home-office-sponsor-compliance.html"
+                                                class="hover:text-white">Your Ultimate Guide
+                                                to Home Office Sponsor Compliance</a></li>
+                                        <li><a href="guide-to-home-office-digital-audits.html"
+                                                class="hover:text-white">Your Guide To Home Office Digital Audits</a>
+                                        </li>
+                                        <li><a href="guide-to-secure-certificate-of-sponsorship.html"
+                                                class="hover:text-white">
+                                                Your interactive guide to secure Certificate of sponsorship</a></li>
+                                        <li class=""><a href="true-cost-of-sponsor-license-revocation.html"
+                                                class="hover:text-white">
+                                                True cost of Sponsor Licence Revocation</a></li>
+                                        <li class=""><a href="fabs-domiciliary-homecare-casestudy.html"
+                                                class="hover:text-white">
+                                                Case Study: Fabs Domiciliary Homecare</a></li>
+                                        <li class=""><a href="How-Gain-Care-Protected-their-licence.html"
+                                                class="hover:text-white">
+                                                How Gain Care Protected Their Sponsor Licence from Revocation</a></li>
+                                        <li class=""><a href="care-sector-crisis.html" class="hover:text-white">
+                                                Care Sector Crisis</a></li>
+                                        <li class=""><a href="Home-Office-Punishing-Sponsors-and-Employers.html"
+                                                class="hover:text-white">
+                                                Home Office Punishing Sponsors and Employers</a></li>
+                                        <li><a href="applying-for-sponsor-licence.html"
+                                                class="hover:text-white">Applying for a Sponsor Licence - FAQs</a></li>
+                                        <li><a href="sponsor-duties-compliance.html" class="hover:text-white">Sponsor
+                                                Duties and Compliance - FAQs</a></li>
+                                        <li class=""><a href="2026-most-dangerous-year-for-sponsor-licence-holders.html"
+                                                class="hover:text-white">
+                                                2026 - The most dangerous year for Sponsor Licence holders</a></li>
+                                        <li class=""><a href="sponsor-guidance-appendix-d-guide.html"
+                                                class="hover:text-white">
+                                                Sponsor Guidance Appendix D Guide</a></li>
+                                        <li><a href="care-Industry-hours-and-pay-calculator.html"
+                                                class="hover:text-white">
+                                                Care Sector Sponsorship & Fiscal Year Calculator</a></li>
+
+                                    </ul>
+                                </div>
+
+
+                                <!-- Column 3 -->
+                                <div class="font-bold text-white mb-3">
+                                    <a href="quizzes.html">
+                                        <h5 class="font-bold text-black mb-3">Quizzes</h5>
+                                    </a>
+                                    <ul class="space-y-2 text-sm text-gray-300 font-medium">
+                                        <li><a href="quiz-sponsor-licence-compliance-health-check.html"
+                                                class="hover:text-white" target="_blank">Sponsor License Compliance
+                                                Health Check</a></li>
+                                        <li><a href="Sponsor-Compliance-Challenge-Quiz.html" class="hover:text-white"
+                                                target="_blank">Sponsor Compliance Challenge</a></li>
+                                        <li><a href="Home-Office-Digital-Audit-Quiz.html" class="hover:text-white"
+                                                target="_blank">Home Office Digital Audit Quiz</a></li>
+                                        <li><a href="Test-Your-CoS-Request-Knowledge-Quiz.html" class="hover:text-white"
+                                                target="_blank">Test Your CoS Knowledge Quiz</a></li>
+                                        <li class=""><a href="test-your-knowledge-of-the-golden-record.html"
+                                                class="hover:text-white" target="_blank">Test your Knowledge of the
+                                                golden record</a></li>
+                                        <li class=""><a href="revocation-risk-assessment.html" class="hover:text-white"
+                                                target="_blank">Revocation Risk Assessment</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="text-gray-500 hover:text-[#49b280] font-medium text-sm">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menu-btn" class="lg:hidden text-gray-700 focus:outline-none">
+                    <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Fullscreen Menu -->
+        <div id="mobile-menu" class="fixed inset-0 bg-[#16142B] text-white hidden flex-col justify-between ">
+            <div>
+                <!-- Top Section -->
+                <div class="flex items-center justify-center p-0 mb-8">
+                    <img src="assets/images/logo.webp" alt="Logo" class="h-48">
+                    <button id="close-btn" class="text-white text-2xl">&times;</button>
+                </div>
+                <nav class=" ">
+                    <a href="index.html" class="px-6 block py-3 border-b border-gray-700 uppercase">Home</a>
+                    <div class="border-b border-gray-700">
+                        <button class="px-6 w-full flex justify-between items-center py-3 accordion-btn uppercase ">
+                            <a href="benefits.html">Benefits</a>
+                            <i class="fas fa-angle-down accordion-icon transition-transform duration-300 "></i>
+                        </button>
+                        <div class="accordion-content hidden pl-6 pr-4 space-y-2 uppercase">
+                            <ul>
+                                <li class="mb-3"><a class="hover:text-[#49b280]"
+                                        href="24-7-hr-compliance-home-office.html">24x7 HR Home Office compliance</a>
+                                </li>
+                                <li class="mb-3"><a class="hover:text-[#49b280]"
+                                        href="monitor-your-migrants.html">Monitor Your Migrants</a></li>
+                                <li class="mb-3"><a class="hover:text-[#49b280]" href="visa-expiry-alerts.html">Visa
+                                        Expiry Alerts</a></li>
+                                <li class="mb-3"><a class="hover:text-[#49b280]"
+                                        href="right-to-work-digital-records.html">RTW Digital records</a></li>
+                                <li class="mb-3"><a class="hover:text-[#49b280]"
+                                        href="migrants-leave-and-absence-management.html">Leave and absence
+                                        management</a></li>
+                                <li class="mb-3"><a class="hover:text-white"
+                                        href="tailored-policies-home-office-compliance.html">Tailored Policies for Home
+                                        Office compliance</a></li>
+                                <li class="mb-3"><a class="hover:text-white" href="home-office-guidance.html">Home
+                                        Office Guidance</a></li>
+                                <li class="mb-3"><a class="hover:text-white"
+                                        href="50-sponsored-employee-checklist.html">50+ Sponsored Employee Checklist</a>
+                                </li>
+                                <li class="mb-3"><a class="hover:text-white"
+                                        href="100-sponsored-employee-staff-records.html">100+ Sponsored Employee Staff
+                                        Records</a></li>
+                                <li class="mb-3"><a class="hover:text-white"
+                                        href="fast-track-home-office-compliance-onboarding.html">Fast Track Home Office
+                                        Compliance Onboarding</a></li>
+                                <li class="mb-3"><a class="hover:text-white" href="cos-success-strategy.html">CoS
+                                        Success Strategy</a></li>
+                                <li class="mb-3"><a class="hover:text-white"
+                                        href="monthly-home-office-mock-audits.html">Monthly Home Office Mock Audits</a>
+                                </li>
+                                <li class="mb-3"><a class="hover:text-white"
+                                        href="level-7-hr-compliance-success-manager.html">Level 7 HR Compliance Success
+                                        manager</a></li>
+                                <li class="mb-3"><a class="hover:text-white" href="panel-of-solicitors.html">Panel of
+                                        Solicitors</a></li>
+                                <li class="mb-3"><a class="hover:text-white" href="after-sales-support.html"
+                                        target="_blank">After Sales Support</a></li>
+                            </ul>
+
+
+                        </div>
+                    </div>
+                    <a href="calculate-your-savings.html"
+                        class="px-6 block py-3 border-b border-gray-700 uppercase">Pricing</a>
+
+                    <!-- Businesses accordion -->
+                    <div class="border-b border-gray-700">
+                        <button class="w-full flex justify-between items-center py-3 px-6 accordion-btn uppercase">
+                            Businesses
+                            <i class="fas fa-angle-down accordion-icon transition-transform duration-300"></i>
+                        </button>
+                        <div class="accordion-content hidden pl-6 pr-4 space-y-2 uppercase">
+                            <a href="care.html" class="block py-3">Health And Social Care Providers</a>
+                            <a href="construction.html" class="block py-3">Construction</a>
+                            <a href="it.html" class="block py-3">IT</a>
+                            <a href="fintech.html" class="block py-3">Fintech</a>
+                        </div>
+                    </div>
+
+                    <a href="about.html" class="px-6 block py-3 border-b border-gray-700 uppercase">About Us</a>
+
+                    <!-- Resources accordion -->
+                    <div class="border-b border-gray-700">
+                        <button
+                            class="px-6 w-full flex justify-between items-center py-3 accordion-btn uppercase current">
+                            <a href="knowledge-hub.html">Knowledge hub</a>
+                            <i class="fas fa-angle-down accordion-icon transition-transform duration-300 "></i>
+                        </button>
+                        <div class="accordion-content hidden pl-6 pr-4 space-y-2 uppercase">
+                            <ul>
+                                <h5 class="font-bold text-white mb-3 mt-4">Blogs</h5>
+                                <li class="mb-3"><a href="is-your-car-home-hr-ready-for-the-home-office-audit.html"
+                                        class="hover:text-[#49b280]">Is Your Care Home's HR Ready for a Home
+                                        Office Audit?</a></li>
+                                <li class="mb-3"><a
+                                        href="drowning-in-paperwork-how-to-streamline-your-care-agencys-hr-and-stay-compliant.html"
+                                        class="hover:text-[#49b280]">Drowning in Paperwork?</a></li>
+                                <li class="mb-3"><a
+                                        href="navigating-the-maze-of-sponsor-licence-compliance-are-you-monitoring-your-migrant-workers-correctly.html"
+                                        class="hover:text-[#49b280]">Navigating the Maze of Sponsor Licence
+                                        Compliance</a></li>
+                                <li class="mb-3"><a
+                                        href="how-hr-software-secures-a-rating-and-boosts-cos-allocation.html"
+                                        class="hover:text-[#49b280]">How Your HR Software Can Secure Your A-Rating and
+                                        Boost Your CoS Allocation?</a></li>
+                                <li class="mb-3"><a
+                                        href="over-50-sponsor-licence-checks-and-counting-are-you-missing-a-critical-step.html"
+                                        class="hover:text-[#49b280]">Over 50 Sponsor Licence Checks and
+                                        Counting</a></li>
+                                <li class="mb-3"><a href="navigating-pain-points-for-sponsor-licence-holders.html"
+                                        class="hover:text-[#49b280]">The
+                                        Key Pain
+                                        Points for UK Sponsor Licence Holders</a></li>
+                                <li class="mb-3"><a href="home-office-updates-immigration-rules.html"
+                                        class="hover:text-[#49b280]">Home Office updates Immigration Rules</a></li>
+                                <li class="mb-3"><a href="immigration-skills-charge-price-increase.html"
+                                        class="hover:text-[#49b280]">6 Weeks to Act Before 32% Immigration Skills Charge
+                                        Increase</a></li>
+                                <li class="mb-3"><a href="home-office-panic-to-readiness.html"
+                                        class="hover:text-[#49b280]">From Home Office Panic to Home-Office Readiness in
+                                        3 Hours</a></li>
+                                <li class="mb-3"><a href="home-office-licence-enforcement.html"
+                                        class="hover:text-[#49b280]">Home Office Licence Enforcement</a></li>
+                                <li class="mb-3"><a href="golden-record-sponsor-licence.html"
+                                        class="hover:text-[#49b280]">Golden Record for Sponsor Licence</a></li>
+                                <li class="mb-3"><a href="home-office-sms-phishing-scams.html"
+                                        class="hover:text-[#49b280]">
+                                        Home Office SMS Phishing Scams</a></li>
+                                <li class="mb-3"><a href="2026-dangerous-year-sponsor-licence-holders.html"
+                                        class="hover:text-[#49b280]">
+                                        2026 - The most dangerous year for Sponsor Licence holders</a></li>
+                                <li class="mb-3"><a href="2026-sponsor-license-compliance-update.html"
+                                        class="hover:text-[#49b280]">
+                                        The 2026 Sponsor Licence Compliance Update</a></li>
+
+
+                                <h5 class="font-bold text-white mb-3 mt-4">Resources for Businesses</h5>
+                                <!-- <li class="mb-3"><a href="event.html" class="hover:text-white">Attend Cardiff Event to Safeguard your Sponsor Licence</a></li> -->
+                                <li class="mb-3"><a href="sponsor-compliance-knowledge-series.html"
+                                        class="hover:text-white">Sponsor Compliance Knowledge series</a></li>
+                                <li class="mb-3"><a href="product-showcase.html" class="hover:text-white">IRS HR Product
+                                        Showcase</a></li>
+                                <li class="mb-3"><a href="all-in-one-sponsor-compliance-software.html"
+                                        class="hover:text-white">All in One Sponsor Compliance Software</a></li>
+                                <li class="mb-3"><a href="HomeOffice-HMRC-Data-matching-from-april-2026.html"
+                                        class="hover:text-white">Home Office HMRC Data Matching from April 2026</a></li>
+                                <li class="mb-3"><a href="HomeOffice-HMRC-Data-matching-from-april-2026.html"
+                                        class="hover:text-white">Home Office HMRC Data Matching from April 2026</a></li>
+                                <li class="mb-3"><a href="sponsor-licence-revocation-risk.html"
+                                        class="hover:text-white">Sponsor Licence Revocation Risk</a></li>
+                                <li class="mb-3"><a href="guide-right-to-work-checks.html" class="hover:text-white">A
+                                        Guide
+                                        to Conducting Right to Work Checks</a></li>
+                                <li class="mb-3"><a href="sponsor-license-compliance-pitfalls.html"
+                                        class="hover:text-white">Your ultimate guide
+                                        to Sponsor Licence Compliance pitfalls</a></li>
+                                <li class="mb-3"><a href="guide-to-home-office-sponsor-compliance.html"
+                                        class="hover:text-white">Your Ultimate Guide
+                                        to Home Office Sponsor Compliance</a></li>
+                                <li class="mb-3"><a href="guide-to-home-office-digital-audits.html"
+                                        class="hover:text-white">Your Guide To Home Office Digital Audits</a></li>
+                                <li class="mb-3"><a href="guide-to-secure-certificate-of-sponsorship.html"
+                                        class="hover:text-white">
+                                        Your interactive guide to secure Certificate of sponsorship</a></li>
+                                <li class="mb-3"><a href="true-cost-of-sponsor-license-revocation.html"
+                                        class="hover:text-white">
+                                        True cost of Sponsor Licence Revocation</a></li>
+                                <li class="mb-3"><a href="fabs-domiciliary-homecare-casestudy.html"
+                                        class="hover:text-white">
+                                        Case Study: Fabs Domiciliary Homecare</a></li>
+                                <li class="mb-3"><a href="care-sector-crisis.html" class="hover:text-white">
+                                        Care Sector Crisis</a></li>
+                                <li class="mb-3"><a href="Home-Office-Punishing-Sponsors-and-Employers.html"
+                                        class="hover:text-white">
+                                        Home Office Punishing Sponsors and Employers</a></li>
+                                <li class="mb-3"><a href="applying-for-sponsor-licence.html"
+                                        class="hover:text-white">Applying for a Sponsor Licence - FAQs</a></li>
+                                <li class="mb-3"><a href="sponsor-duties-compliance.html"
+                                        class="hover:text-white">Sponsor Duties and Compliance - FAQs</a></li>
+                                <li class="mb-3"><a href="2026-most-dangerous-year-for-sponsor-licence-holders.html"
+                                        class="hover:text-white">
+                                        2026 - The most dangerous year for Sponsor Licence holders</a></li>
+                                <li class="mb-3"><a href="sponsor-guidance-appendix-d-guide.html"
+                                        class="hover:text-white">
+                                        Sponsor Guidance Appendix D Guide</a></li>
+                                <li class="mb-3"><a href="care-Industry-hours-and-pay-calculator.html"
+                                        class="hover:text-white">
+                                        Care Sector Sponsorship & Fiscal Year Calculator</a></li>
+
+
+                                <h5 class="font-bold text-white mb-3 mt-4">Quizzes</h5>
+                                <li class="mb-3"><a href="quiz-sponsor-licence-compliance-health-check.html"
+                                        class="hover:text-white" target="_blank">Sponsor License Compliance Health
+                                        Check</a></li>
+                                <li class="mb-3"><a href="Sponsor-Compliance-Challenge-Quiz.html"
+                                        class="hover:text-white" target="_blank">Sponsor Compliance Challenge</a></li>
+                                <li class="mb-3"><a href="Home-Office-Digital-Audit-Quiz.html" class="hover:text-white"
+                                        target="_blank">Home Office Digital Audit Quiz</a></li>
+                                <li class="mb-3"><a href="Test-Your-CoS-Request-Knowledge-Quiz.html"
+                                        class="hover:text-white" target="_blank">Test Your CoS Knowledge Quiz</a></li>
+                                <li class="mb-3"><a href="test-your-knowledge-of-the-golden-record.html"
+                                        class="hover:text-white" target="_blank">Test your Knowledge of the golden
+                                        record</a></li>
+                                <li class="mb-3"><a href="revocation-risk-assessment.html" class="hover:text-white"
+                                        target="_blank">Revocation Risk Assessment</a></li>
+
+                            </ul>
+
+
+                        </div>
+                    </div>
+
+                    <a href="contact.html" class="px-6 block py-3 border-b border-gray-700 uppercase">Contact</a>
+                </nav>
+            </div>
+
+            <!-- Footer -->
+            <div class="border-t border-gray-700 text-sm contact-info">
+                <h4 class="font-bold mb-2">Contact Info</h4>
+                <p>Second Floor, 189 Brompton Road, Next to Harrods, Knightsbridge London, SW3 1NE</p>
+                <p>0333 577 4771</p>
+                <p>care@irslimited.co.uk</p>
+                <a href="https://www.linkedin.com/company/irs-limited"
+                    class="inline-block mt-2 text-white hover:text-gray-300"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.youtube.com/@SponsorComplianceMadeEasy" target="_blank"
+                    class="inline-block mt-2 text-white hover:text-gray-300">
+                    <i class="fab fa-youtube text-xl mr-2"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Course Hero Section -->
+    <header id="top" class="bg-brand-dark text-white relative overflow-hidden py-20 lg:py-24">
+        <div class="absolute top-0 right-0 -mr-28 -mt-28 w-[30rem] h-[30rem] rounded-full bg-brand-gold opacity-10 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-1/4 w-96 h-96 rounded-full bg-brand-gold opacity-5 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-8">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-brand-gold/40 text-brand-gold_bright text-xs font-bold uppercase tracking-widest mb-6">
+                        <i class="fa-solid fa-award"></i> Practical DIY CPD-Style Training &bull; 2026 Edition
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl font-extrabold leading-[1.15] tracking-tight mb-6">
+                        Your Practical DIY Course: <span class="gold-gradient-text">CoS Salary Rules, The 1/12th Myth &amp; Fluctuating Shifts</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-gray-300 leading-relaxed mb-8 max-w-3xl">
+                        Other providers charge hundreds for generic slide decks. <strong class="text-white">IRS HR</strong> gives UK Sponsor Licence holders a practical, interactive, self-paced course to master the <strong class="text-white">Home Office’s 1/12th salary rule</strong>, manage variable-hour rotas under <strong class="text-brand-gold_bright">SW 14.3A &amp; SW 14.3B</strong>, eliminate the 5 most common payroll mistakes, and earn your personalised <strong class="text-white">Certificate of Completion</strong>.
+                    </p>
+
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#course-workspace" onclick="selectModule(1)" class="bg-brand-gold hover:bg-brand-gold_dark text-white px-7 py-4 rounded-xl font-bold transition-all shadow-gold inline-flex items-center gap-2.5 text-sm sm:text-base">
+                            <i class="fa-solid fa-play"></i>
+                            <span>Start Module 1 Now</span>
+                        </a>
+                        <a href="success-stories.html" class="bg-white/10 hover:bg-white/15 border border-white/15 text-white px-7 py-4 rounded-xl font-semibold transition-all inline-flex items-center gap-2.5 text-sm sm:text-base">
+                            <i class="fa-solid fa-star text-brand-gold_bright"></i>
+                            <span>See IRS HR Client Results</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Course Snapshot Card -->
+                <div class="lg:col-span-4">
+                    <div class="bg-brand-slate rounded-2xl p-6 sm:p-7 border border-brand-gold/30 shadow-2xl">
+                        <div class="flex items-center justify-between border-b border-gray-700 pb-4 mb-5">
+                            <span class="text-xs font-bold uppercase tracking-wider text-brand-gold_bright">Course Overview</span>
+                            <span class="text-xs bg-brand-gold/20 text-brand-gold_bright px-2.5 py-1 rounded-full font-semibold">100% Free DIY</span>
+                        </div>
+                        <ul class="space-y-3.5 text-sm text-gray-300">
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-layer-group text-brand-gold w-4"></i>
+                                <span><strong class="text-white">5 Interactive Modules</strong> + Live Payroll Lab</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-regular fa-clock text-brand-gold w-4"></i>
+                                <span><strong class="text-white">~25 Mins Self-Paced</strong> (1.5 CPD Hrs Equiv.)</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-gavel text-brand-gold w-4"></i>
+                                <span>Updated for <strong class="text-white">Treal Care [2026]</strong> &amp; SW 14.3B</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-certificate text-brand-gold w-4"></i>
+                                <span><strong class="text-white">Instant Certificate</strong> (PDF &amp; PNG Download)</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-user-tie text-brand-gold w-4"></i>
+                                <span>Backed by <strong class="text-white">IRS HR Tech &amp; Solicitor Panel</strong></span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    
+    <!-- MAIN INTERACTIVE COURSE WORKSPACE -->
+    <main id="course-workspace" class="py-16 lg:py-20 max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+
+            <!-- LEFT SIDEBAR: Interactive Course Syllabus Navigation -->
+            <aside class="lg:col-span-4 lg:sticky lg:top-28 space-y-6">
+                <div class="bg-white rounded-2xl shadow-soft border border-gray-200/90 p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h2 class="text-sm font-extrabold uppercase tracking-wider text-brand-dark">Course Curriculum</h2>
+                        <span id="sidebarCompletedCount" class="text-xs font-bold text-brand-gold_dark bg-brand-gold_light px-2.5 py-1 rounded-full border border-brand-gold_border">0 / 5 Done</span>
+                    </div>
+
+                    <div class="space-y-2.5" id="moduleNavList">
+                        <button type="button" onclick="selectModule(1)" id="nav-mod-1" class="w-full text-left p-3.5 rounded-xl border transition-all flex items-start gap-3.5 bg-brand-dark text-white border-brand-gold shadow-sm">
+                            <span id="icon-mod-1" class="w-7 h-7 rounded-lg bg-brand-gold text-brand-dark font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+                            <div>
+                                <div class="text-xs font-bold uppercase tracking-wider text-brand-gold_bright">Module 1</div>
+                                <div class="text-sm font-semibold leading-snug mt-0.5">The 1/12th Salary Rule &amp; Hidden Breaches</div>
+                            </div>
+                        </button>
+
+                        <button type="button" onclick="selectModule(2)" id="nav-mod-2" class="w-full text-left p-3.5 rounded-xl border transition-all flex items-start gap-3.5 bg-brand-ivory text-gray-700 border-gray-200 hover:border-brand-gold">
+                            <span id="icon-mod-2" class="w-7 h-7 rounded-lg bg-gray-200 text-gray-600 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+                            <div>
+                                <div class="text-xs font-bold uppercase tracking-wider text-gray-400">Module 2</div>
+                                <div class="text-sm font-semibold leading-snug mt-0.5">Fluctuating Shifts, Rotas &amp; SW 14.3A/3B</div>
+                            </div>
+                        </button>
+
+                        <button type="button" onclick="selectModule(3)" id="nav-mod-3" class="w-full text-left p-3.5 rounded-xl border transition-all flex items-start gap-3.5 bg-brand-ivory text-gray-700 border-gray-200 hover:border-brand-gold">
+                            <span id="icon-mod-3" class="w-7 h-7 rounded-lg bg-gray-200 text-gray-600 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+                            <div>
+                                <div class="text-xs font-bold uppercase tracking-wider text-gray-400">Module 3</div>
+                                <div class="text-sm font-semibold leading-snug mt-0.5">The 5 Most Common Mistakes &amp; Fixes</div>
+                            </div>
+                        </button>
+
+                        <button type="button" onclick="selectModule(4)" id="nav-mod-4" class="w-full text-left p-3.5 rounded-xl border transition-all flex items-start gap-3.5 bg-brand-ivory text-gray-700 border-gray-200 hover:border-brand-gold">
+                            <span id="icon-mod-4" class="w-7 h-7 rounded-lg bg-gray-200 text-gray-600 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">4</span>
+                            <div>
+                                <div class="text-xs font-bold uppercase tracking-wider text-gray-400">Module 4</div>
+                                <div class="text-sm font-semibold leading-snug mt-0.5">What Sponsors Must Do Right Now</div>
+                            </div>
+                        </button>
+
+                        <button type="button" onclick="selectModule(5)" id="nav-mod-5" class="w-full text-left p-3.5 rounded-xl border transition-all flex items-start gap-3.5 bg-brand-ivory text-gray-700 border-gray-200 hover:border-brand-gold">
+                            <span id="icon-mod-5" class="w-7 h-7 rounded-lg bg-gray-200 text-gray-600 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-award"></i>
+                            </span>
+                            <div>
+                                <div class="text-xs font-bold uppercase tracking-wider text-brand-gold_dark">Module 5 &bull; Exam</div>
+                                <div class="text-sm font-semibold leading-snug mt-0.5">Final Assessment &amp; Certificate Generator</div>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Companion Courses Box (Using User's Exact Reference Links) -->
+                <div class="bg-brand-dark text-white rounded-2xl p-6 border border-gray-800">
+                    <span class="text-[11px] font-bold uppercase tracking-widest text-brand-gold_bright">IRS HR Learning Pathway</span>
+                    <h3 class="text-base font-bold mt-1 mb-3">Continue Your Sponsor Training</h3>
+                    <p class="text-xs text-gray-400 leading-relaxed mb-4">
+                        Combine this salary compliance module with our flagship UKVI Sponsor Licence courses:
+                    </p>
+                    <div class="space-y-2.5">
+                        <a href="https://irshr.co.uk/IRS-HR-CoS-Course.html" target="_blank" rel="noopener" class="flex items-center justify-between p-3 rounded-xl bg-brand-slate border border-gray-700 hover:border-brand-gold transition-all group">
+                            <div class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-file-contract text-brand-gold text-sm"></i>
+                                <span class="text-xs font-semibold group-hover:text-brand-gold_bright">IRS HR Practical CoS Course</span>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-gray-400"></i>
+                        </a>
+                        <a href="https://irshr.co.uk/2026-Sponsor-Licence-Survival-Course.html" target="_blank" rel="noopener" class="flex items-center justify-between p-3 rounded-xl bg-brand-slate border border-gray-700 hover:border-brand-gold transition-all group">
+                            <div class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-shield-halved text-brand-gold text-sm"></i>
+                                <span class="text-xs font-semibold group-hover:text-brand-gold_bright">2026 Sponsor Licence Survival Course</span>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-gray-400"></i>
+                        </a>
+                        <a href="https://irshr.co.uk/success-stories.html" target="_blank" rel="noopener" class="flex items-center justify-between p-3 rounded-xl bg-brand-slate border border-gray-700 hover:border-brand-gold transition-all group">
+                            <div class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-trophy text-brand-gold text-sm"></i>
+                                <span class="text-xs font-semibold group-hover:text-brand-gold_bright">Verified Client Success Stories</span>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-gray-400"></i>
+                        </a>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- RIGHT CONTENT AREA: Active Module Lessons -->
+            <div class="lg:col-span-8">
+
+                <!-- ========================================================= -->
+                <!-- MODULE 1: THE 1/12TH SALARY RULE & HIDDEN BREACHES        -->
+                <!-- ========================================================= -->
+                <section id="module-1" class="bg-white rounded-2xl shadow-soft border border-gray-200/90 p-7 sm:p-11">
+                    <div class="flex flex-wrap items-center justify-between gap-3 pb-6 border-b border-gray-100 mb-8">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-brand-gold_dark bg-brand-gold_light px-3 py-1 rounded-full border border-brand-gold_border">Module 1 of 5</span>
+                            <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-dark mt-3">
+                                What is the Home Office's 1/12th Salary Rule—and how might sponsors be accidentally breaching their sponsor duties?
+                            </h2>
+                        </div>
+                    </div>
+
+                    <div class="space-y-6 text-gray-600 leading-relaxed text-sm sm:text-base">
+                        <p>
+                            For years, UKVI compliance officers audited sponsored workers using a simple spreadsheet shortcut: take the gross annual salary stated on the worker’s Certificate of Sponsorship (CoS), divide it by 12, and check every monthly payslip. If even one month dipped below that <strong>1/12th figure</strong>, the Home Office routinely alleged a mandatory breach under <strong>Annex C1(aa)</strong> and moved to revoke the Sponsor Licence.
+                        </p>
+
+                        <!-- Highlight Box: Court of Appeal Landmark Ruling -->
+                        <div class="bg-brand-ivory border-l-4 border-brand-gold p-6 rounded-r-2xl">
+                            <div class="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-brand-gold_dark mb-2">
+                                <i class="fa-solid fa-scale-balanced"></i> What Changed: R (Treal Care (UK) Ltd) v SSHD [2026] EWCA Civ 1420
+                            </div>
+                            <p class="text-gray-700">
+                                In November 2026, the Court of Appeal <strong>rejected</strong> the Home Office’s rigid 1/12th monthly requirement. Lord Justice Peter Jackson held that where sponsored workers work uneven or fluctuating hours, compliance with an annual CoS salary requires a <strong>rounded, evidence-based assessment</strong> across a representative period—not a mechanical division by twelve every single month.
+                            </p>
+                        </div>
+
+                        <h3 class="text-xl font-bold text-brand-dark pt-2">So How Are Sponsors Still Accidentally Breaching Their Duties?</h3>
+                        <p>
+                            <em>Treal Care</em> is <strong>not a free pass to underpay</strong>. Sponsors are still getting suspended and revoked today because of two critical realities:
+                        </p>
+
+                        <div class="grid sm:grid-cols-2 gap-5 my-4">
+                            <div class="p-5 rounded-xl bg-white border border-gray-200 shadow-sm">
+                                <div class="w-9 h-9 rounded-lg bg-red-50 text-red-600 flex items-center justify-center mb-3">
+                                    <i class="fa-solid fa-calendar-xmark"></i>
+                                </div>
+                                <h4 class="font-bold text-brand-dark mb-1.5">1. The New 3-Month Rolling Trap (SW 14.3B)</h4>
+                                <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                                    From April 2026, Appendix Skilled Worker introduced <strong>SW 14.3B</strong>. Sponsors can no longer rely purely on annualised year-end figures. A monthly-paid worker on uneven hours must receive <strong>at least 1/4 (25%) of their annual CoS salary across every consecutive 3-month window</strong>.
+                                </p>
+                            </div>
+                            <div class="p-5 rounded-xl bg-white border border-gray-200 shadow-sm">
+                                <div class="w-9 h-9 rounded-lg bg-amber-50 text-amber-700 flex items-center justify-center mb-3">
+                                    <i class="fa-solid fa-folder-open"></i>
+                                </div>
+                                <h4 class="font-bold text-brand-dark mb-1.5">2. Missing Explanations &amp; Unreported Dips</h4>
+                                <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                                    Even when a single-month dip is lawful (e.g., short unpaid leave or shift swap), failing to hold contemporaneous HR evidence or failing to report prolonged pay reductions on the SMS within <strong>10 working days</strong> triggers a breach under Part 3 of the Sponsor Guidance.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Mini Quick-Check Activity -->
+                        <div class="bg-brand-dark text-white rounded-2xl p-6 mt-6">
+                            <div class="text-xs font-bold uppercase tracking-wider text-brand-gold_bright mb-2">
+                                <i class="fa-solid fa-bolt mr-1"></i> Module 1 Quick Check
+                            </div>
+                            <p class="text-sm font-medium mb-4">
+                                True or False: Under the Treal Care Court of Appeal judgment, if a sponsored worker on fluctuating shifts is underpaid for 3 consecutive months, the sponsor is completely safe as long as the annual total balances by month 12.
+                            </p>
+                            <div class="flex flex-wrap gap-3">
+                                <button type="button" onclick="checkMiniQuiz(1, false)" class="px-5 py-2.5 rounded-lg bg-white/10 hover:bg-brand-gold hover:text-brand-dark text-sm font-semibold transition-all border border-white/15">True</button>
+                                <button type="button" onclick="checkMiniQuiz(1, true)" class="px-5 py-2.5 rounded-lg bg-white/10 hover:bg-brand-gold hover:text-brand-dark text-sm font-semibold transition-all border border-white/15">False</button>
+                            </div>
+                            <div id="mini-feedback-1" class="hidden mt-4 p-3.5 rounded-xl text-xs sm:text-sm"></div>
+                        </div>
+                    </div>
+
+                    <!-- Footer Controls -->
+                    <div class="mt-10 pt-6 border-t border-gray-100 flex flex-wrap items-center justify-between gap-4">
+                        <span class="text-xs text-gray-400">Complete this module to update your progress bar.</span>
+                        <button type="button" onclick="completeModuleAndNext(1)" class="bg-brand-gold hover:bg-brand-gold_dark text-white px-7 py-3.5 rounded-xl font-bold text-sm transition-all shadow-gold inline-flex items-center gap-2">
+                            <span>Mark Complete &amp; Continue to Module 2</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- ========================================================= -->
+                <!-- MODULE 2: FLUCTUATING SHIFTS, UNEVEN ROTAS & SW 14.3A/3B  -->
+                <!-- ========================================================= -->
+                <section id="module-2" class="hidden bg-white rounded-2xl shadow-soft border border-gray-200/90 p-7 sm:p-11">
+                    <div class="pb-6 border-b border-gray-100 mb-8">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-gold_dark bg-brand-gold_light px-3 py-1 rounded-full border border-brand-gold_border">Module 2 of 5</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-dark mt-3">
+                            What to Keep in Mind for Fluctuating Shifts, Uneven Rotas &amp; Variable Hours
+                        </h2>
+                    </div>
+
+                    <div class="space-y-6 text-gray-600 leading-relaxed text-sm sm:text-base">
+                        <p>
+                            Healthcare, domiciliary care, hospitality, logistics, and shift-based UK employers rarely have identical hours every single week. To stay 100% compliant under the April 2026 Immigration Rules, your HR and rota scheduling teams must enforce <strong>three non-negotiable guardrails</strong>:
+                        </p>
+
+                        <!-- 3 Guardrails Cards -->
+                        <div class="space-y-4">
+                            <div class="p-5 rounded-xl bg-brand-ivory border border-brand-gold_border flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-brand-dark text-brand-gold_bright font-extrabold flex items-center justify-center shrink-0">A</div>
+                                <div>
+                                    <h4 class="font-bold text-brand-dark text-base">The 17-Week Regular Cycle &amp; 48-Hour Cap (SW 14.3A)</h4>
+                                    <p class="text-sm text-gray-600 mt-1">
+                                        Hours exceeding 48 hours in peak weeks only count toward Skilled Worker salary thresholds if the worker’s regular shift cycle is <strong>17 weeks or fewer</strong> and averages <strong>no more than 48 hours per week</strong> across the full cycle.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="p-5 rounded-xl bg-brand-ivory border border-brand-gold_border flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-brand-dark text-brand-gold_bright font-extrabold flex items-center justify-center shrink-0">B</div>
+                                <div>
+                                    <h4 class="font-bold text-brand-dark text-base">Unpaid Rest Weeks Are Protected (SW 14.3A(b)–(c))</h4>
+                                    <p class="text-sm text-gray-600 mt-1">
+                                        If a worker works a compressed pattern (e.g., 60 hours/week for 2 weeks followed by 1 unpaid rest week = 40 hrs/wk average), the unpaid rest week counts toward the average and <strong>does NOT count as an unauthorised absence</strong>. Put the exact repeating cycle in their employment contract!
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="p-5 rounded-xl bg-brand-ivory border border-brand-gold_border flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-brand-dark text-brand-gold_bright font-extrabold flex items-center justify-center shrink-0">C</div>
+                                <div>
+                                    <h4 class="font-bold text-brand-dark text-base">The Mandatory Rolling 3-Month 25% Floor (SW 14.3B)</h4>
+                                    <p class="text-sm text-gray-600 mt-1">
+                                        Never wait until the end of the tax year to reconcile hours. Every consecutive 3-month window for monthly-paid staff (or 12-week window for weekly-paid staff) must hit at least <strong>25% of the annual CoS salary</strong>.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Interactive Practice Lab inside Module 2 -->
+                        <div class="mt-8 bg-brand-ivory rounded-2xl p-6 sm:p-8 border-2 border-brand-gold_border">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <div>
+                                    <span class="text-xs font-extrabold uppercase tracking-wider text-brand-gold_dark"><i class="fa-solid fa-flask mr-1"></i> Interactive Practice Lab</span>
+                                    <h4 class="text-lg font-bold text-brand-dark">Test a Variable-Hour Worker's 3-Month Rolling Pay</h4>
+                                </div>
+                                <button type="button" onclick="loadLabPreset()" class="text-xs font-bold text-brand-gold_dark hover:underline">Reset to Care Worker Example</button>
+                            </div>
+
+                            <div class="grid sm:grid-cols-4 gap-3 mb-5">
+                                <div>
+                                    <label class="block text-[11px] font-bold text-gray-600 mb-1">Annual CoS (£)</label>
+                                    <input type="number" id="labAnnual" value="25000" oninput="runPracticeLab()" class="w-full px-3 py-2 bg-white border border-gray-300 rounded-lg text-sm font-semibold focus:ring-2 focus:ring-brand-gold outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-bold text-gray-600 mb-1">Month 1 Pay (£)</label>
+                                    <input type="number" id="labM1" value="1850" oninput="runPracticeLab()" class="w-full px-3 py-2 bg-white border border-gray-300 rounded-lg text-sm font-semibold focus:ring-2 focus:ring-brand-gold outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-bold text-gray-600 mb-1">Month 2 Pay (£)</label>
+                                    <input type="number" id="labM2" value="2300" oninput="runPracticeLab()" class="w-full px-3 py-2 bg-white border border-gray-300 rounded-lg text-sm font-semibold focus:ring-2 focus:ring-brand-gold outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-bold text-gray-600 mb-1">Month 3 Pay (£)</label>
+                                    <input type="number" id="labM3" value="2150" oninput="runPracticeLab()" class="w-full px-3 py-2 bg-white border border-gray-300 rounded-lg text-sm font-semibold focus:ring-2 focus:ring-brand-gold outline-none">
+                                </div>
+                            </div>
+
+                            <div id="labResultBox" class="p-4 rounded-xl bg-white border border-gray-200 text-xs sm:text-sm"></div>
+                        </div>
+                    </div>
+
+                    <!-- Footer Controls -->
+                    <div class="mt-10 pt-6 border-t border-gray-100 flex flex-wrap items-center justify-between gap-4">
+                        <button type="button" onclick="selectModule(1)" class="text-sm font-semibold text-gray-500 hover:text-brand-dark inline-flex items-center gap-2">
+                            <i class="fa-solid fa-arrow-left"></i> Previous Module
+                        </button>
+                        <button type="button" onclick="completeModuleAndNext(2)" class="bg-brand-gold hover:bg-brand-gold_dark text-white px-7 py-3.5 rounded-xl font-bold text-sm transition-all shadow-gold inline-flex items-center gap-2">
+                            <span>Mark Complete &amp; Continue to Module 3</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- ========================================================= -->
+                <!-- MODULE 3: THE 5 MOST COMMON MISTAKES & HOW TO AVOID THEM  -->
+                <!-- ========================================================= -->
+                <section id="module-3" class="hidden bg-white rounded-2xl shadow-soft border border-gray-200/90 p-7 sm:p-11">
+                    <div class="pb-6 border-b border-gray-100 mb-8">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-gold_dark bg-brand-gold_light px-3 py-1 rounded-full border border-brand-gold_border">Module 3 of 5</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-dark mt-3">
+                            The 5 Most Common Sponsor Salary Mistakes—and How to Avoid Them
+                        </h2>
+                        <p class="text-sm text-gray-500 mt-2">
+                            Review each real-world pitfall below and tick off the preventive controls your business has in place.
+                        </p>
+                    </div>
+
+                    <div class="space-y-5">
+                        <!-- Mistake 1 -->
+                        <div class="p-6 rounded-2xl border border-gray-200 bg-brand-ivory hover:border-brand-gold transition-colors">
+                            <div class="flex items-start justify-between gap-4 mb-2">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-8 h-8 rounded-full bg-red-100 text-red-700 font-extrabold text-xs flex items-center justify-center shrink-0">01</span>
+                                    <h3 class="font-bold text-brand-dark text-base">Paying less than the CoS salary after a change in hours or a payroll error</h3>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-600 pl-11 mb-3">
+                                Reducing a worker’s contracted hours (e.g., from 40 to 35 hours/week) or miskeying an hourly rate instantly drops gross pay below the CoS commitment—triggering mandatory revocation ground <strong>Annex C1(aa)</strong>.
+                            </p>
+                            <div class="pl-11">
+                                <div class="bg-white p-3.5 rounded-xl border border-green-200 text-xs sm:text-sm text-gray-700">
+                                    <strong class="text-green-700"><i class="fa-solid fa-check-circle mr-1"></i> How to Avoid It:</strong> Lock CoS salary thresholds inside your HR-to-Payroll workflow so no line manager can reduce a sponsored worker’s contracted hours without HR &amp; legal sign-off and a pre-payroll variance alert.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mistake 2 -->
+                        <div class="p-6 rounded-2xl border border-gray-200 bg-brand-ivory hover:border-brand-gold transition-colors">
+                            <div class="flex items-center gap-3 mb-2">
+                                <span class="w-8 h-8 rounded-full bg-red-100 text-red-700 font-extrabold text-xs flex items-center justify-center shrink-0">02</span>
+                                <h3 class="font-bold text-brand-dark text-base">Not reporting a pay cut on the Sponsor Management System (SMS) within 10 working days</h3>
+                            </div>
+                            <p class="text-sm text-gray-600 pl-11 mb-3">
+                                Even where a temporary salary reduction is permitted, failing to notify UKVI via the SMS within <strong>10 working days</strong> turns a manageable HR adjustment into a formal reporting breach (Annex C2).
+                            </p>
+                            <div class="pl-11">
+                                <div class="bg-white p-3.5 rounded-xl border border-green-200 text-xs sm:text-sm text-gray-700">
+                                    <strong class="text-green-700"><i class="fa-solid fa-check-circle mr-1"></i> How to Avoid It:</strong> Assign automated 10-working-day SMS countdown tasks to your Level 1 Users whenever any salary change, statutory leave reduction, or shift restructuring occurs.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mistake 3 -->
+                        <div class="p-6 rounded-2xl border border-gray-200 bg-brand-ivory hover:border-brand-gold transition-colors">
+                            <div class="flex items-center gap-3 mb-2">
+                                <span class="w-8 h-8 rounded-full bg-red-100 text-red-700 font-extrabold text-xs flex items-center justify-center shrink-0">03</span>
+                                <h3 class="font-bold text-brand-dark text-base">Not reporting unpaid or reduced-pay absence of more than 4 weeks in a calendar year</h3>
+                            </div>
+                            <p class="text-sm text-gray-600 pl-11 mb-3">
+                                Under Sponsor Guidance <strong>S4.19–S4.31</strong>, if a sponsored worker is absent without pay (or on reduced pay) for more than 4 cumulative weeks in a calendar year outside statutory exceptions (like maternity or sick leave), you must normally stop sponsoring them and report on the SMS. Note: in <em>Treal Care</em>, compassionate leave for Ms L was <em>not</em> an automatic exemption!
+                            </p>
+                            <div class="pl-11">
+                                <div class="bg-white p-3.5 rounded-xl border border-green-200 text-xs sm:text-sm text-gray-700">
+                                    <strong class="text-green-700"><i class="fa-solid fa-check-circle mr-1"></i> How to Avoid It:</strong> Track cumulative calendar-year unpaid leave days automatically per sponsored worker and set an early warning trigger at <strong>15 working days (3 weeks)</strong>.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mistake 4 -->
+                        <div class="p-6 rounded-2xl border border-gray-200 bg-brand-ivory hover:border-brand-gold transition-colors">
+                            <div class="flex items-center gap-3 mb-2">
+                                <span class="w-8 h-8 rounded-full bg-red-100 text-red-700 font-extrabold text-xs flex items-center justify-center shrink-0">04</span>
+                                <h3 class="font-bold text-brand-dark text-base">Training or extra hours that never make it into payroll</h3>
+                            </div>
+                            <p class="text-sm text-gray-600 pl-11 mb-3">
+                                Exactly what happened to Worker <strong>Ms O</strong> in <em>Treal Care</em>! Mandatory induction or care training hours weren’t submitted to payroll before the monthly cut-off, making her payslip look underpaid to UKVI compliance officers.
+                            </p>
+                            <div class="pl-11">
+                                <div class="bg-white p-3.5 rounded-xl border border-green-200 text-xs sm:text-sm text-gray-700">
+                                    <strong class="text-green-700"><i class="fa-solid fa-check-circle mr-1"></i> How to Avoid It:</strong> Integrate rota/training logs directly with payroll before cut-off. If an omission is spotted later, issue an immediate <strong>remediation top-up BACS payment</strong> and document it on file (just as Treal Care did before revocation).
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mistake 5 -->
+                        <div class="p-6 rounded-2xl border border-gray-200 bg-brand-ivory hover:border-brand-gold transition-colors">
+                            <div class="flex items-center gap-3 mb-2">
+                                <span class="w-8 h-8 rounded-full bg-red-100 text-red-700 font-extrabold text-xs flex items-center justify-center shrink-0">05</span>
+                                <h3 class="font-bold text-brand-dark text-base">No record of why one month's pay looks lower than another</h3>
+                            </div>
+                            <p class="text-sm text-gray-600 pl-11 mb-3">
+                                The Court of Appeal confirmed that UKVI must assess valid explanations—but if your HR files contain zero paper trail explaining why May’s payslip was £200 lower than June’s, the Home Office will assume unlawful underpayment.
+                            </p>
+                            <div class="pl-11">
+                                <div class="bg-white p-3.5 rounded-xl border border-green-200 text-xs sm:text-sm text-gray-700">
+                                    <strong class="text-green-700"><i class="fa-solid fa-check-circle mr-1"></i> How to Avoid It:</strong> Maintain a <strong>Contemporaneous Payslip Variance Log</strong> inside your Appendix-D digital file attaching signed unpaid leave requests, fit notes, shift-swap sheets, or lump-sum reconciliation notes to the exact pay period.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Interactive Self-Audit Checklist -->
+                        <div class="p-6 rounded-2xl bg-brand-dark text-white mt-6">
+                            <div class="flex items-center justify-between mb-3">
+                                <h4 class="font-bold text-brand-gold_bright text-sm uppercase tracking-wider"><i class="fa-solid fa-list-check mr-1.5"></i> Quick Self-Audit: Which Controls Do You Already Have?</h4>
+                                <span id="auditScorePill" class="text-xs font-bold bg-white/10 px-3 py-1 rounded-full">0 / 5 Checked</span>
+                            </div>
+                            <div class="space-y-2.5 text-sm">
+                                <label class="flex items-center gap-3 cursor-pointer p-2 rounded-lg hover:bg-white/5">
+                                    <input type="checkbox" class="audit-cb w-4 h-4 accent-amber-500" onchange="updateAuditScore()">
+                                    <span>We check rolling 3-month gross pay (&ge; 25% of CoS) every pay run</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer p-2 rounded-lg hover:bg-white/5">
+                                    <input type="checkbox" class="audit-cb w-4 h-4 accent-amber-500" onchange="updateAuditScore()">
+                                    <span>We have a 10-working-day SMS reporting workflow for salary/hour changes</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer p-2 rounded-lg hover:bg-white/5">
+                                    <input type="checkbox" class="audit-cb w-4 h-4 accent-amber-500" onchange="updateAuditScore()">
+                                    <span>We automatically track cumulative unpaid leave against the 4-week yearly cap</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer p-2 rounded-lg hover:bg-white/5">
+                                    <input type="checkbox" class="audit-cb w-4 h-4 accent-amber-500" onchange="updateAuditScore()">
+                                    <span>Training &amp; extra hours are reconciled before payroll closes every month</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer p-2 rounded-lg hover:bg-white/5">
+                                    <input type="checkbox" class="audit-cb w-4 h-4 accent-amber-500" onchange="updateAuditScore()">
+                                    <span>Every monthly pay dip has a written explanation stored in an Appendix-D Golden Record</span>
+                                </label>
+                            </div>
+                            <div id="auditScoreFeedback" class="mt-4 text-xs text-gray-300 border-t border-gray-700 pt-3">
+                                Tick the controls currently active in your organisation to evaluate your UKVI audit readiness.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Footer Controls -->
+                    <div class="mt-10 pt-6 border-t border-gray-100 flex flex-wrap items-center justify-between gap-4">
+                        <button type="button" onclick="selectModule(2)" class="text-sm font-semibold text-gray-500 hover:text-brand-dark inline-flex items-center gap-2">
+                            <i class="fa-solid fa-arrow-left"></i> Previous Module
+                        </button>
+                        <button type="button" onclick="completeModuleAndNext(3)" class="bg-brand-gold hover:bg-brand-gold_dark text-white px-7 py-3.5 rounded-xl font-bold text-sm transition-all shadow-gold inline-flex items-center gap-2">
+                            <span>Mark Complete &amp; Continue to Module 4</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- ========================================================= -->
+                <!-- MODULE 4: WHAT SPONSORS NEED TO KNOW RIGHT NOW & IRS HR   -->
+                <!-- ========================================================= -->
+                <section id="module-4" class="hidden bg-white rounded-2xl shadow-soft border border-gray-200/90 p-7 sm:p-11">
+                    <div class="pb-6 border-b border-gray-100 mb-8">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-gold_dark bg-brand-gold_light px-3 py-1 rounded-full border border-brand-gold_border">Module 4 of 5</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-dark mt-3">
+                            What Sponsor Licence Holders Need to Know Right Now
+                        </h2>
+                    </div>
+
+                    <div class="space-y-6 text-gray-600 leading-relaxed text-sm sm:text-base">
+                        <p>
+                            Since April 2026, compliance enforcement has entered a new era. The Home Office no longer relies solely on surprise physical visits—automated <strong>HMRC PAYE data matching</strong> flags salary discrepancies in near real time. Relying on disconnected spreadsheets, general HR tools, and manual reminders is now the #1 cause of CoS refusals and licence suspensions.
+                        </p>
+
+                        <!-- Executive Summary Pillars -->
+                        <div class="grid sm:grid-cols-3 gap-4">
+                            <div class="p-5 rounded-xl bg-brand-ivory border border-gray-200">
+                                <div class="text-brand-gold_dark font-extrabold text-lg mb-1">1. Golden Record</div>
+                                <p class="text-xs text-gray-600 leading-relaxed">Unify Payroll, HR, Rotas, Right-to-Work, and CoS data into one auditable Appendix-D cloud record.</p>
+                            </div>
+                            <div class="p-5 rounded-xl bg-brand-ivory border border-gray-200">
+                                <div class="text-brand-gold_dark font-extrabold text-lg mb-1">2. Monthly Mock Audits</div>
+                                <p class="text-xs text-gray-600 leading-relaxed">Stress-test your files every month to find missing docs, visa expiries, and SW 14.3B pay dips before UKVI does.</p>
+                            </div>
+                            <div class="p-5 rounded-xl bg-brand-ivory border border-gray-200">
+                                <div class="text-brand-gold_dark font-extrabold text-lg mb-1">3. Rapid Legal Backup</div>
+                                <p class="text-xs text-gray-600 leading-relaxed">Use <em>Treal Care’s</em> residual discretion precedent effectively by having specialist immigration solicitors ready on demand.</p>
+                            </div>
+                        </div>
+
+                        <!-- Why IRS HR Leads the UK -->
+                        <div class="bg-brand-dark text-white rounded-2xl p-7 border border-brand-gold/40 my-6">
+                            <div class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-brand-gold_bright mb-2">
+                                <i class="fa-solid fa-crown"></i> The IRS HR Difference — Unmatched in the UK
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Smart AI Tech + Automation + Panel of Specialist Immigration Solicitors</h3>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-5">
+                                Most providers sell either basic HR software <em>or</em> hourly legal advice. <strong>IRS HR</strong> is at the forefront of helping UK Sponsor Licence holders by combining <strong>all-in-one AI-assisted compliance automation</strong> with <strong>direct access to a dedicated panel of immigration solicitors</strong>—an integrated protection model no one else in the UK is doing.
+                            </p>
+                            <div class="grid sm:grid-cols-2 gap-3 text-xs text-gray-200">
+                                <div class="flex items-center gap-2.5"><i class="fa-solid fa-check text-brand-gold_bright"></i> Automated Appendix-D "Golden Record"</div>
+                                <div class="flex items-center gap-2.5"><i class="fa-solid fa-check text-brand-gold_bright"></i> Rolling 3-Month &amp; Visa Expiry Alerts</div>
+                                <div class="flex items-center gap-2.5"><i class="fa-solid fa-check text-brand-gold_bright"></i> Monthly Proactive Mock UKVI Audits</div>
+                                <div class="flex items-center gap-2.5"><i class="fa-solid fa-check text-brand-gold_bright"></i> Direct Solicitor Panel for CoS &amp; Legal Advice</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Footer Controls -->
+                    <div class="mt-10 pt-6 border-t border-gray-100 flex flex-wrap items-center justify-between gap-4">
+                        <button type="button" onclick="selectModule(3)" class="text-sm font-semibold text-gray-500 hover:text-brand-dark inline-flex items-center gap-2">
+                            <i class="fa-solid fa-arrow-left"></i> Previous Module
+                        </button>
+                        <button type="button" onclick="completeModuleAndNext(4)" class="bg-brand-gold hover:bg-brand-gold_dark text-white px-7 py-3.5 rounded-xl font-bold text-sm transition-all shadow-gold inline-flex items-center gap-2">
+                            <span>Mark Complete &amp; Take Final Assessment</span>
+                            <i class="fa-solid fa-award"></i>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- ========================================================= -->
+                <!-- MODULE 5: FINAL ASSESSMENT & CERTIFICATE GENERATOR        -->
+                <!-- ========================================================= -->
+                <section id="module-5" class="hidden bg-white rounded-2xl shadow-soft border border-gray-200/90 p-7 sm:p-11">
+                    <div class="pb-6 border-b border-gray-100 mb-8">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-gold_dark bg-brand-gold_light px-3 py-1 rounded-full border border-brand-gold_border">Module 5 of 5 &bull; Certification</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-dark mt-3">
+                            Final Knowledge Assessment &amp; Instant Certificate Generator
+                        </h2>
+                        <p class="text-sm text-gray-500 mt-2">
+                            Answer at least <strong>4 out of 5 questions</strong> correctly to unlock and download your personalised <strong>IRS HR Certificate of Completion</strong>.
+                        </p>
+                    </div>
+
+                    <!-- Quiz Container -->
+                    <form id="finalQuizForm" class="space-y-6">
+                        <!-- Q1 -->
+                        <div class="p-5 rounded-xl bg-brand-ivory border border-gray-200">
+                            <p class="font-bold text-brand-dark text-sm sm:text-base mb-3">1. What did the Court of Appeal decide in <em>Treal Care [2026] EWCA Civ 1420</em> regarding the Home Office's 1/12th monthly salary rule?</p>
+                            <div class="space-y-2 text-sm text-gray-700">
+                                <label class="flex items-start gap-2.5 cursor-pointer"><input type="radio" name="q1" value="a" class="mt-1 accent-amber-600"><span>Sponsors must strictly pay 1/12th of the annual CoS salary every single month without exception.</span></label>
+                                <label class="flex items-start gap-2.5 cursor-pointer"><input type="radio" name="q1" value="b" class="mt-1 accent-amber-600"><span>The rigid 1/12th rule was rejected; compliance for uneven-hour workers requires a rounded, evidence-based assessment.</span></label>
+                                <label class="flex items-start gap-2.5 cursor-pointer"><input type="radio" name="q1" value="c" class="mt-1 accent-amber-600"><span>Sponsors no longer need to meet CoS salary thresholds at all.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Q2 -->
+                        <div class="p-5 rounded-xl bg-brand-ivory border border-gray-200">
+                            <p class="font-bold text-brand-dark text-sm sm:text-base mb-3">2. Under April 2026 Skilled Worker rule SW 14.3B, what minimum salary must a monthly-paid worker with uneven hours receive across every consecutive 3-month period?</p>
+                            <div class="space-y-2 text-sm text-gray-700">
+                                <label class="flex items-start gap-2.5 cursor-pointer"><input type="radio" name="q2" value="a" class="mt-1 accent-amber-600"><span>At least 1/4 (25%) of their required annual CoS salary.</span></label>
+                                <label class="flex items-start gap-2.5 cursor-pointer"><input type="radio" name="q2" value="b" class="mt-1 accent-amber-600"><span>Any amount, provided they receive a bonus at month 12.</span></label>
+                                <label class="flex items-start gap-2.5 cursor-pointer"><input type="radio" name="q2" value="c" class="mt-1 accent-amber-600"><span>At least 50% of their annual salary.</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Q3 -->
+                        <div class="p-5 rounded-xl bg-brand-ivory border border-gray-200">
+                            <p class="font-bold text-brand-dark text-sm sm:text-base mb-3">3. Under SW 14.3A, what is the maximum regular shift cycle length over which uneven weekly hours (including weeks over 48 hours and unpaid rest weeks) can be averaged?</p>
+                            <div class="space-y-2 text-sm text-gray-700">
+                                <label class="flex items-start gap-2.5 cursor-pointer"><input type="radio" name="q3" value="a" class="mt-1 accent-amber-600"><span>52 weeks</span></label>
+                                <label class="flex items-start gap-2.5 cursor-pointer"><input type="radio" name="q3" value="b" class="mt-1 accent-amber-600"><span>17 weeks (averaging &le; 48 hours per week)</span></label>
+                                <label class="flex items-start gap-2.5 cursor-pointer"><input type="radio" name="q3" value="c" class="mt-1 accent-amber-600"><span>4 weeks</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Q4 -->
+                        <div class="p-5 rounded-xl bg-brand-ivory border border-gray-200">
+                            <p class="font-bold text-brand-dark text-sm sm:text-base mb-3">4. Within how many working days must a sponsor report a reportable salary reduction on the Sponsor Management System (SMS)?</p>
+                            <div class="space-y-2 text-sm text-gray-700">
+                                <label class="flex items-start gap-2.5 cursor-pointer"><input type="radio" name="q4" value="a" class="mt-1 accent-amber-600"><span>30 working days</span></label>
+                                <label class="flex items-start gap-2.5 cursor-pointer"><input type="radio" name="q4" value="b" class="mt-1 accent-amber-600"><span>10 working days</span></label>
+                                <label class="flex items-start gap-2.5 cursor-pointer"><input type="radio" name="q4" value="c" class="mt-1 accent-amber-600"><span>At the end of the tax year</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Q5 -->
+                        <div class="p-5 rounded-xl bg-brand-ivory border border-gray-200">
+                            <p class="font-bold text-brand-dark text-sm sm:text-base mb-3">5. If a sponsored worker takes non-exempt unpaid leave exceeding how many weeks in a calendar year must the sponsor normally stop sponsoring them and report via SMS?</p>
+                            <div class="space-y-2 text-sm text-gray-700">
+                                <label class="flex items-start gap-2.5 cursor-pointer"><input type="radio" name="q5" value="a" class="mt-1 accent-amber-600"><span>More than 4 weeks in a calendar year</span></label>
+                                <label class="flex items-start gap-2.5 cursor-pointer"><input type="radio" name="q5" value="b" class="mt-1 accent-amber-600"><span>More than 12 weeks in a calendar year</span></label>
+                                <label class="flex items-start gap-2.5 cursor-pointer"><input type="radio" name="q5" value="c" class="mt-1 accent-amber-600"><span>Unpaid leave never needs to be tracked</span></label>
+                            </div>
+                        </div>
+
+                        <div id="quizStatusMessage" class="hidden p-4 rounded-xl text-sm font-medium"></div>
+
+                        <!-- <button type="submit" class="w-full bg-brand-dark hover:bg-brand-slate text-brand-gold_bright font-bold py-4 px-6 rounded-xl transition-all border border-brand-gold flex items-center justify-center gap-2.5 text-base shadow-md">
+                            <i class="fa-solid fa-check-double"></i>
+                            <span>Submit Assessment &amp; Unlock Certificate</span>
+                        </button> -->
+                        <button type="submit" id="assessmentSubmitBtn"
+    class="w-full bg-brand-dark hover:bg-brand-slate text-brand-gold_bright font-bold py-4 px-6 rounded-xl transition-all border border-brand-gold flex items-center justify-center gap-2.5 text-base shadow-md">
+
+    <i class="fa-solid fa-check-double"></i>
+    <span>Submit Assessment &amp; Unlock Certificate</span>
+
+</button>
+                    </form>
+
+                    <!-- CERTIFICATE GENERATOR PANEL (Unlocks upon Passing >= 4/5) -->
+                    <div id="certificateSection" class="hidden mt-10 pt-10 border-t-2 border-brand-gold_border">
+                        <div class="bg-brand-gold_light border border-brand-gold rounded-2xl p-6 sm:p-8 mb-8">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-10 h-10 rounded-full bg-brand-gold text-white flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-trophy"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-extrabold text-brand-dark">Congratulations! Personalise Your Certificate</h3>
+                                    <p class="text-xs sm:text-sm text-gray-600">Enter your details below to instantly generate and download your verified IRS HR Certificate of Completion.</p>
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-3 gap-4 mb-5">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">Full Name *</label>
+                                    <input type="text" id="certNameInput" placeholder="e.g. Elisabeth Fabiyi" oninput="renderLiveCertificate()" class="w-full px-3.5 py-2.5 bg-white border border-gray-300 rounded-xl text-sm font-medium focus:ring-2 focus:ring-brand-gold outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">Organisation Name *</label>
+                                    <input type="text" id="certCompanyInput" placeholder="e.g. Apex Care Group Ltd" oninput="renderLiveCertificate()" class="w-full px-3.5 py-2.5 bg-white border border-gray-300 rounded-xl text-sm font-medium focus:ring-2 focus:ring-brand-gold outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">Role / Title</label>
+                                    <input type="text" id="certRoleInput" placeholder="e.g. Authorising Officer" oninput="renderLiveCertificate()" class="w-full px-3.5 py-2.5 bg-white border border-gray-300 rounded-xl text-sm font-medium focus:ring-2 focus:ring-brand-gold outline-none">
+                                </div>
+                            </div>
+
+                            <div class="flex flex-wrap gap-3">
+                                <button type="button" onclick="downloadCertificatePNG()" class="bg-brand-gold hover:bg-brand-gold_dark text-white px-6 py-3 rounded-xl font-bold text-sm transition-all shadow-gold inline-flex items-center gap-2">
+                                    <i class="fa-solid fa-download"></i>
+                                    <span>Download Certificate (PNG)</span>
+                                </button>
+                                <button type="button" onclick="window.print()" class="bg-brand-dark hover:bg-gray-800 text-brand-gold_bright px-6 py-3 rounded-xl font-bold text-sm transition-all inline-flex items-center gap-2 border border-brand-gold/40">
+                                    <i class="fa-solid fa-print"></i>
+                                    <span>Print / Save as PDF</span>
+                                </button>
+                                <a href="#assessment" class="bg-white hover:bg-gray-50 text-brand-dark px-6 py-3 rounded-xl font-bold text-sm transition-all inline-flex items-center gap-2 border border-gray-300">
+                                    <i class="fa-regular fa-calendar-check text-brand-gold_dark"></i>
+                                    <span>Next Step: Book Free Compliance Demo</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- LIVE VISUAL CERTIFICATE PREVIEW (Printable) -->
+                        <div id="printableCertificate" class="bg-white p-6 sm:p-10 rounded-2xl border-8 border-double border-brand-gold shadow-xl relative overflow-hidden text-center">
+                            <!-- Corner Ornaments -->
+                            <div class="absolute top-3 left-3 w-12 h-12 border-t-2 border-l-2 border-brand-gold opacity-70"></div>
+                            <div class="absolute top-3 right-3 w-12 h-12 border-t-2 border-r-2 border-brand-gold opacity-70"></div>
+                            <div class="absolute bottom-3 left-3 w-12 h-12 border-b-2 border-l-2 border-brand-gold opacity-70"></div>
+                            <div class="absolute bottom-3 right-3 w-12 h-12 border-b-2 border-r-2 border-brand-gold opacity-70"></div>
+
+                            <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-brand-dark text-brand-gold_bright text-[11px] font-bold uppercase tracking-widest mb-4">
+                                <i class="fa-solid fa-shield-halved"></i> IRS HR &bull; UK Sponsor Compliance Academy
+                            </div>
+
+                            <h3 class="font-serif text-3xl sm:text-4xl font-bold text-brand-dark tracking-tight mb-2">
+                                Certificate of Completion
+                            </h3>
+                            <p class="text-xs uppercase tracking-[0.25em] text-brand-gold_dark font-bold mb-6">
+                                Continuing Professional Development (DIY Practical Module)
+                            </p>
+
+                            <p class="text-sm text-gray-500 italic mb-2">This is to certify that</p>
+                            <div id="certDisplayName" class="font-serif text-2xl sm:text-4xl font-bold text-brand-dark border-b-2 border-brand-gold_border inline-block px-8 pb-2 mb-2">
+                                Your Name Here
+                            </div>
+                            <p id="certDisplayOrg" class="text-sm font-semibold text-gray-600 mb-6">
+                                Authorising Officer &bull; UK Sponsor Licence Holder
+                            </p>
+
+                            <p class="text-xs sm:text-sm text-gray-600 max-w-xl mx-auto leading-relaxed mb-6">
+                                has successfully completed the practical DIY compliance course and assessment on:<br>
+                                <strong class="text-brand-dark text-sm sm:text-base">“CoS Salary Compliance: The Home Office 1/12th Rule, Treal Care [2026] EWCA Civ 1420, Uneven Rotas (SW 14.3A / SW 14.3B) &amp; Avoiding Sponsor Breaches”</strong>
+                            </p>
+
+                            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-gray-200 max-w-2xl mx-auto items-end text-xs">
+                                <div class="text-left">
+                                    <div class="font-bold text-brand-dark" id="certDisplayDate">24 November 2026</div>
+                                    <div class="text-gray-400 uppercase tracking-wider text-[10px]">Date Awarded</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="w-14 h-14 mx-auto rounded-full bg-brand-gold_light border-2 border-brand-gold flex flex-col items-center justify-center text-brand-gold_dark font-extrabold">
+                                        <span class="text-xs leading-none">1.5</span>
+                                        <span class="text-[8px] uppercase">CPD Hrs</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="font-serif italic font-bold text-brand-dark text-sm">IRS HR Compliance Team</div>
+                                    <div class="text-gray-400 uppercase tracking-wider text-[10px]" id="certDisplayId">ID: IRSHR-2026-8841</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Hidden Canvas for Instant High-Res PNG Download -->
+                        <canvas id="certCanvas" width="1400" height="960" class="hidden"></canvas>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+
+    <section id="assessment" class="py-24 bg-white">
+
+        <div class="max-w-7xl mx-auto px-4">
+
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+                <!-- Left Content -->
+                <div>
+                    <div class="inline-block bg-blue-100 text-blue-800 font-bold px-4 py-1 rounded-full text-sm mb-6">
+                        THE IRS HR DEFENCE
+                    </div>
+
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">
+                        Survive The New Home Office in 2026 with IRS HR
+                    </h2>
+
+                    <div class="space-y-8">
+
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div
+                                    class="flex items-center justify-center h-12 w-12 rounded-md bg-brand-gold  text-white shadow-md">
+                                    <i data-lucide="database" class="w-6 h-6"></i>
+                                </div>
+                            </div>
+
+                            <div class="ml-4">
+                                <h3 class="text-lg font-bold text-gray-900">The Golden Record</h3>
+                                <p class="text-gray-600 mt-1">Integrate Payroll, HR, and Recruitment data streams into a
+                                    single, auditable "golden record” cloud-based secure system. The Home Office
+                                    compliance gaps is automatically secure according to the Home Office’s Appendix-D
+                                    Guidance</p>
+                            </div>
+
+                        </div>
+
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div
+                                    class="flex items-center justify-center h-12 w-12 rounded-md bg-brand-gold  text-white shadow-md">
+                                    <i data-lucide="bell-ring" class="w-6 h-6"></i>
+                                </div>
+                            </div>
+
+                            <div class="ml-4">
+                                <h3 class="text-lg font-bold text-gray-900">Sponsor Automations </h3>
+                                <p class="text-gray-600 mt-1">Automated reminders for unauthorised absence, prolonged
+                                    sick leave and location changes — before deadlines are missed. Identify gaps and
+                                    proactively address them instead of ignoring your breaches. </p>
+                            </div>
+
+                        </div>
+
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div
+                                    class="flex items-center justify-center h-12 w-12 rounded-md bg-brand-gold  text-white shadow-md">
+                                    <i data-lucide="clipboard-check" class="w-6 h-6"></i>
+                                </div>
+                            </div>
+
+                            <div class="ml-4">
+                                <h3 class="text-lg font-bold text-gray-900">Monthly Mock Audits</h3>
+                                <p class="text-gray-600 mt-1">Why wait for the Home Office? We stress-test your systems
+                                    monthly. We find the gaps—missing docs, visa expiries—so you fix them before they
+                                    become a fine. Smart Tech that keeps you compliant 24X7</p>
+                            </div>
+                        </div>
+
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div
+                                    class="flex items-center justify-center h-12 w-12 rounded-md bg-brand-gold  text-white shadow-md">
+                                    <i data-lucide="scale" class="w-6 h-6"></i>
+                                </div>
+                            </div>
+
+                            <div class="ml-4">
+                                <h3 class="text-lg font-bold text-gray-900">Direct Solicitor Access</h3>
+                                <p class="text-gray-600 mt-1">Home Office Compliance is a legal minefield. Your
+                                    subscription includes access to our panel of solicitors. Don't Google complex
+                                    issues—get expert legal guidance immediately. We don’t take introductory fees and
+                                    thus remain impartial. </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right Form -->
+
+                <div class="bg-white p-8 rounded-3xl shadow-2xl border border-gray-100 relative">
+
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Book Your Strategy Demo</h3>
+                    <p class="text-gray-500 mb-6 text-sm">Select a time to see how the IRS HR "Golden Record" protects
+                        you.</p>
+
+                    <form class="space-y-4" id="leadForm" method="POST" data-email="pc@irslimited.co.uk"
+                        action="https://script.google.com/macros/s/AKfycbz2GnlqojLNYcIAoqxwJ3paL4eXeeOn4a43rcy8BFrI0LHXn3jt7DfskUXiDSzj0Vg/exec">
+
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-1">Company Name</label>
+                            <input type="text"
+                                class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition"
+                                placeholder="e.g. Acme Care Ltd" name="company">
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-1">Your Name</label>
+                                <input type="text"
+                                    class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-blue-500 outline-none transition"
+                                    placeholder="John Doe" name="name" required>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-1">Mobile</label>
+                                <input type="tel"
+                                    class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-blue-500 outline-none transition"
+                                    placeholder="07700..." name="phone" required>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-1">Work Email</label>
+                                <input type="email"
+                                    class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-blue-500 outline-none transition"
+                                    placeholder="john@company.com" name="email" required>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-1">Number of
+                                    Employees</label>
+                                <input type="text"
+                                    class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-blue-500 outline-none transition"
+                                    placeholder="300" name="employees" required>
+                            </div>
+
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-1">Preferred Date</label>
+                                <input type="date"
+                                    class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-blue-500 outline-none transition"
+                                    name="date" required>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-1">Preferred Time</label>
+                                <input id="timePicker"
+                                    class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-blue-500 outline-none transition"
+                                    placeholder="09:00 AM" name="time" required />
+                                <p class="block text-sm text-gray-700 mb-1 mt-2">Choose a time 2 hours from now</p>
+                            </div>
+                        </div>
+
+                        <button type="submit" id="submitLeadBtn"
+                            class="w-full bg-brand-gold hover:bg-brand-gold_dark text-white font-bold py-4 rounded-xl shadow-lg hover:shadow-xl transition transform hover:-translate-y-0.5 mt-2">
+                            Secure My Priority Demo Slot
+                        </button>
+
+                        <div class="text-center mt-4">
+                            <span class="text-xs text-gray-400 flex items-center justify-center">
+                                <i data-lucide="lock" class="w-3 h-3 mr-1"></i> 100% Confidential & Secure
+                            </span>
+                        </div>
+                    </form>
+
+                    <div id="successModal"
+                        class="fixed inset-0 z-50 flex items-center justify-center hidden bg-black bg-opacity-50 px-4">
+                        <div
+                            class="bg-white rounded-2xl p-8 max-w-sm w-full text-center shadow-2xl transform transition-all">
+                            <div
+                                class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                        d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900 mb-2">Priority IRS HR Demo Request Received!
+                            </h3>
+                            <p class="text-gray-600 mb-6">Thank you for reaching out to IRS HR Priority Team. We've
+                                secured your slot and will
+                                be in touch shortly.</p>
+                            <button onclick="closeModal()"
+                                class="w-full bg-brand-gold hover:bg-brand-gold_dark text-white font-bold py-3 rounded-xl transition">
+                                Great, thanks!
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+            <br>
+            <br>
+            <br>
+            <p><i>We don’t provide immigration advice but connect you to our panel of solicitors for immigration advice.
+                    The information above is only for informational purposes and shouldn’t be construed as immigration
+                    advice.</i></p>
+
+        </div>
+
+    </section>
+
+    <footer class="bg-[#1b182f] "
+        style="background-image: url(assets/images/shape/shape-8.webp);background-repeat: no-repeat;background-position: bottom right;    background-position-y: 370px;">
+        <!-- Top Section -->
+        <div class="w-full border-b border-gray-700">
+            <div class="auto-container mx-auto flex flex-col md:flex-row items-center justify-between py-6 px-6">
+
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <img src="assets/images/logo.webp" alt="Logo" class="h-40">
+                </div>
+
+                <!-- Contact Info -->
+                <div class="flex flex-col md:flex-row items-center gap-10 mt-4 md:mt-0">
+                    <!-- Email -->
+                    <div class="flex items-center gap-2 pr-0 sm:pr-40">
+                        <i class="flaticon-message text-[#49b280] text-3xl mr-2"></i>
+                        <div>
+                            <p class="text-sm uppercase text-[#9390a7]">Email Address</p>
+                            <a href="mailto:care@irslimited.co.uk"
+                                class="font-bold hover:text-[#49b280] text-white text-lg">care@irslimited.co.uk</a>
+                        </div>
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="flex items-center gap-2">
+                        <i class="flaticon-phone-call text-[#49b280] text-3xl mr-2"></i>
+                        <div>
+                            <p class="text-sm uppercase text-[#9390a7]">Call Now</p>
+                            <a href="tel:0333 577 4771" class="font-bold hover:text-[#49b280] text-white text-lg">0333
+                                577 4771</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Section -->
+        <div class="auto-container mx-auto d-block sm:grid grid-cols-3 gap-10 px-6 py-50">
+
+            <!-- About -->
+            <div class="col-span-2">
+                <h3 class="font-bold mb-3 text-white fs_20">About</h3>
+                <p class="text-[#9390a7] leading-[32px] footer-about sm:pr-100 p-0 font-medium">
+                    IRS HR is an advanced AI-Assisted HR compliance platform designed to help UK Sponsor Licence holders
+                    manage workforce compliance effortlessly. From migrant monitoring to maintaining robust
+                    International
+                    Recruitment to solicitor support, we simplify HR so businesses can focus on growth.
+                </p>
+            </div>
+
+            <!-- Address -->
+            <div class="col-span-1">
+                <h3 class="font-bold mb-3 text-white fs_20 mt-10 sm:mt-0">Address</h3>
+                <p class="text-[#9390a7] leading-[32px] font-medium ">
+                    Second Floor, 189 Brompton Road,<br>
+                    Next to Harrods, Knightsbridge London,<br>
+                    SW3 1NE
+                </p>
+                <ul class="social-links clearfix" style="display: flex;">
+                    <li><a href="https://www.linkedin.com/company/irs-limited"
+                            class="flex items-center justify-center w-12 h-12 rounded-full bg-[#1e1b3a] hover:bg-[#4ade80] transition duration-300 mt-8"><i
+                                class="fab fa-linkedin text-white"></i></a></li>
+                    <li><a href="https://www.youtube.com/@SponsorComplianceMadeEasy"
+                            class="flex items-center justify-center w-12 h-12 rounded-full bg-[#1e1b3a] hover:bg-[#4ade80] transition duration-300 mt-8"><i
+                                class="fab fa-youtube text-white"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <div class="bg-[#25223c]">
+        <p class="text-center text-gray-400 py-8">© Copyright 2024 by INTERNATIONAL RECRUITMENT SOLUTIONS LIMITED</p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="assets/js/bookingForm.js"></script>
+
+    <script>
+        window.addEventListener("scroll", function () {
+            const navbar = document.getElementById("navbar");
+            const navLinks = document.getElementsByClassName(".links-navbar a");
+
+            if (window.innerWidth >= 768) {
+                if (window.scrollY > 10) {
+                    navbar.classList.add("bg-[#16132A]");
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove("bg-[#16132A]");
+                    navbar.classList.remove('scrolled');
+                }
+            }
+        });
+    </script>
+
+    <script>
+        const menuBtn = document.getElementById("menu-btn");
+        const closeBtn = document.getElementById("close-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+        const accordions = document.querySelectorAll(".accordion-btn");
+
+        menuBtn.addEventListener("click", () => mobileMenu.classList.remove("hidden"));
+        closeBtn.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+
+        accordions.forEach(btn => {
+            btn.addEventListener("click", () => {
+                const content = btn.nextElementSibling;
+                content.classList.toggle("hidden");
+            });
+        });
+    </script>
+
+    <script>
+        function closePopup() {
+            document.getElementById("bottomPopup").style.display = "none";
+        }
+    </script>
+
+    
+    <!-- COURSE ENGINE, INTERACTIVE LAB & CERTIFICATE GENERATOR SCRIPT -->
+    <script>
+        // Course State
+        const completedModules = new Set();
+        let activeModule = 1;
+        let certUniqueId = `IRSHR-2026-${Math.floor(1000 + Math.random() * 9000)}`;
+
+        const formatGBP = (val) => new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP' }).format(val);
+
+        // Switch Active Module View
+        function selectModule(num) {
+            activeModule = num;
+            for (let i = 1; i <= 5; i++) {
+                const section = document.getElementById(`module-${i}`);
+                const navBtn = document.getElementById(`nav-mod-${i}`);
+                const icon = document.getElementById(`icon-mod-${i}`);
+
+                if (i === num) {
+                    section.classList.remove('hidden');
+                    navBtn.className = "w-full text-left p-3.5 rounded-xl border transition-all flex items-start gap-3.5 bg-brand-dark text-white border-brand-gold shadow-sm";
+                    icon.className = "w-7 h-7 rounded-lg bg-brand-gold text-brand-dark font-bold text-xs flex items-center justify-center shrink-0 mt-0.5";
+                } else {
+                    section.classList.add('hidden');
+                    const isDone = completedModules.has(i);
+                    navBtn.className = isDone
+                        ? "w-full text-left p-3.5 rounded-xl border transition-all flex items-start gap-3.5 bg-brand-gold_light/60 text-brand-dark border-brand-gold_border hover:border-brand-gold"
+                        : "w-full text-left p-3.5 rounded-xl border transition-all flex items-start gap-3.5 bg-brand-ivory text-gray-700 border-gray-200 hover:border-brand-gold";
+                    icon.className = isDone
+                        ? "w-7 h-7 rounded-lg bg-green-600 text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5"
+                        : "w-7 h-7 rounded-lg bg-gray-200 text-gray-600 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5";
+                }
+            }
+            // Scroll smoothly to top of course workspace
+            document.getElementById('course-workspace').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        // Mark Module Complete & Advance
+        function completeModuleAndNext(num) {
+            completedModules.add(num);
+            const icon = document.getElementById(`icon-mod-${num}`);
+            icon.innerHTML = '<i class="fa-solid fa-check"></i>';
+            //updateProgressUI();
+            if (num < 5) {
+                selectModule(num + 1);
+            }
+        }
+
+        // Update Top & Sidebar Progress Bars
+        // function updateProgressUI() {
+        //     const count = completedModules.size;
+        //     const percent = Math.round((count / 5) * 100);
+        //     document.getElementById('headerProgressText').innerText = `${percent}%`;
+        //     document.getElementById('headerProgressBar').style.width = `${percent}%`;
+        //     document.getElementById('mobileProgressBar').style.width = `${percent}%`;
+        //     document.getElementById('sidebarCompletedCount').innerText = `${count} / 5 Done`;
+
+        //     if (completedModules.has(5)) {
+        //         const certStatus = document.getElementById('headerCertStatus');
+        //         certStatus.className = "text-[11px] font-bold text-green-700";
+        //         certStatus.innerHTML = '<i class="fa-solid fa-unlock mr-1"></i>Unlocked!';
+        //     }
+        // }
+
+        // Module 1 Mini Knowledge Check
+        function checkMiniQuiz(modNum, isCorrect) {
+            const feedback = document.getElementById(`mini-feedback-${modNum}`);
+            feedback.classList.remove('hidden');
+            if (isCorrect) {
+                feedback.className = "mt-4 p-3.5 rounded-xl text-xs sm:text-sm bg-green-900/60 border border-green-500 text-green-100";
+                feedback.innerHTML = `<i class="fa-solid fa-circle-check text-green-400 mr-1.5"></i><strong>Correct!</strong> Under April 2026 rule <strong>SW 14.3B</strong>, sponsors cannot rely purely on annualised totals if a consecutive 3-month period falls below 25% of the annual CoS salary.`;
+            } else {
+                feedback.className = "mt-4 p-3.5 rounded-xl text-xs sm:text-sm bg-red-900/60 border border-red-500 text-red-100";
+                feedback.innerHTML = `<i class="fa-solid fa-circle-xmark text-red-400 mr-1.5"></i><strong>Not quite!</strong> Although <em>Treal Care</em> rejected a rigid 1/12th monthly test, rule <strong>SW 14.3B</strong> strictly enforces a rolling 3-month 25% minimum floor—you cannot leave shortfalls unresolved for a full quarter.`;
+            }
+        }
+
+        // Module 2 Practice Lab Calculator
+        function loadLabPreset() {
+            document.getElementById('labAnnual').value = 25000;
+            document.getElementById('labM1').value = 1850;
+            document.getElementById('labM2').value = 2300;
+            document.getElementById('labM3').value = 2150;
+            runPracticeLab();
+        }
+
+        function runPracticeLab() {
+            const annual = parseFloat(document.getElementById('labAnnual').value) || 0;
+            const m1 = parseFloat(document.getElementById('labM1').value) || 0;
+            const m2 = parseFloat(document.getElementById('labM2').value) || 0;
+            const m3 = parseFloat(document.getElementById('labM3').value) || 0;
+
+            const oneTwelfth = annual / 12;
+            const floor3Mo = annual / 4;
+            const actual3Mo = m1 + m2 + m3;
+            const dipped = [m1 < oneTwelfth, m2 < oneTwelfth, m3 < oneTwelfth].some(Boolean);
+            const box = document.getElementById('labResultBox');
+
+            if (actual3Mo >= floor3Mo) {
+                if (dipped) {
+                    box.className = "p-4 rounded-xl bg-amber-50 border border-brand-gold text-xs sm:text-sm text-gray-800";
+                    box.innerHTML = `<strong><i class="fa-solid fa-shield-halved text-brand-gold_dark mr-1"></i> Compliant Under Treal Care + SW 14.3B (Log Explanation):</strong> Your 3-month total (<strong>formatGBP(actual3Mo)</strong>)meetsthe25%SW14.3Bfloor(<strong>{formatGBP(floor3Mo)}</strong>). Because one or more individual months dipped below 1/12th (${formatGBP(oneTwelfth)}), attach a shift/rota note to that payslip in your Appendix-D Golden Record.`;
+                } else {
+                    box.className = "p-4 rounded-xl bg-green-50 border border-green-300 text-xs sm:text-sm text-green-900";
+                    box.innerHTML = `<strong><i class="fa-solid fa-circle-check text-green-600 mr-1"></i> Fully Compliant:</strong> Every month exceeds 1/12th (formatGBP(oneTwelfth))andthe3-monthrollingsum({formatGBP(actual3Mo)}) exceeds the 25% SW 14.3B floor (${formatGBP(floor3Mo)}).`;
+                }
+            } else {
+                const gap = floor3Mo - actual3Mo;
+                box.className = "p-4 rounded-xl bg-red-50 border border-red-300 text-xs sm:text-sm text-red-900";
+                box.innerHTML = `<strong><i class="fa-solid fa-triangle-exclamation text-red-600 mr-1"></i> SW 14.3B Breach Alert (Shortfall of formatGBP(gap)):</strong>Your3-monthcumulativepay({formatGBP(actual3Mo)}) is below the mandatory 25% quarterly floor (${formatGBP(floor3Mo)}). Unless covered by statutory leave (e.g. maternity/sick leave), rectify immediately or consult IRS HR's solicitor panel.`;
+            }
+        }
+
+        // Module 3 Self-Audit Checklist Tracker
+        function updateAuditScore() {
+            const boxes = document.querySelectorAll('.audit-cb');
+            let checked = 0;
+            boxes.forEach(cb => { if (cb.checked) checked++; });
+            document.getElementById('auditScorePill').innerText = `${checked} / 5 Checked`;
+
+            const fb = document.getElementById('auditScoreFeedback');
+            if (checked === 5) {
+                fb.innerHTML = `<span class="text-green-400 font-bold"><i class="fa-solid fa-shield-check mr-1"></i> Strong Compliance Posture!</span> Keep these controls automated with monthly mock audits.`;
+            } else if (checked >= 3) {
+                fb.innerHTML = `<span class="text-brand-gold_bright font-bold"><i class="fa-solid fa-triangle-exclamation mr-1"></i> Moderate Exposure:</span> You have ${5 - checked} compliance gap(s) that could trigger an HMRC/UKVI flag. IRS HR automates all 5 controls out of the box.`;
+            } else {
+                fb.innerHTML = `<span class="text-red-400 font-bold"><i class="fa-solid fa-circle-exclamation mr-1"></i> High Revocation Risk:</span> ${5 - checked} essential salary safeguards are missing. We strongly recommend booking a free IRS HR compliance health check below.`;
+            }
+        }
+
+        // Module 5 Final Assessment Handler
+        // Module 5 Final Assessment Handler
+document.getElementById('finalQuizForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const submitBtn = document.getElementById('assessmentSubmitBtn');
+    const statusEl = document.getElementById('quizStatusMessage');
+    const certSec = document.getElementById('certificateSection');
+
+    // Scroll to demo booking section if assessment failed
+    if (submitBtn.dataset.action === 'book-demo') {
+        document.getElementById('assessment').scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+        });
+        return;
+    }
+
+    const answers = {
+        q1: 'b',
+        q2: 'a',
+        q3: 'b',
+        q4: 'b',
+        q5: 'a'
+    };
+
+    let score = 0;
+    let answeredAll = true;
+
+    for (const [key, correctVal] of Object.entries(answers)) {
+        const selected = document.querySelector(
+            `input[name="${key}"]:checked`
+        );
+
+        if (!selected) {
+            answeredAll = false;
+        } else if (selected.value === correctVal) {
+            score++;
+        }
+    }
+
+    statusEl.classList.remove('hidden');
+
+    if (!answeredAll) {
+        statusEl.className = "p-4 rounded-xl text-sm font-medium bg-amber-50 border border-amber-300 text-amber-900";
+
+        statusEl.innerHTML = `
+            <i class="fa-solid fa-circle-info mr-1.5"></i>
+            Please answer all 5 questions before submitting your assessment.
+        `;
+
+        return;
+    }
+
+    if (score >= 4) {
+
+        // Passed assessment
+        statusEl.className = "p-4 rounded-xl text-sm font-medium bg-green-50 border border-green-300 text-green-900";
+
+        statusEl.innerHTML = `
+            <i class="fa-solid fa-trophy text-green-600 mr-1.5"></i>
+            <strong>Passed with ${score}/5 (${score * 20}%)!</strong>
+            Your IRS HR Certificate of Completion is now unlocked below.
+        `;
+
+        completedModules.add(5);
+
+        document.getElementById('icon-mod-5').innerHTML =
+            '<i class="fa-solid fa-check"></i>';
+
+        certSec.classList.remove('hidden');
+
+        renderLiveCertificate();
+
+        certSec.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+        });
+
+    } else {
+
+        // Failed assessment
+        statusEl.className = "p-4 rounded-xl text-sm font-medium bg-red-50 border border-red-300 text-red-900";
+
+        statusEl.innerHTML = `
+            <i class="fa-solid fa-circle-exclamation mr-1.5"></i>
+            <strong>You scored ${score}/5 (${score * 20}%).</strong>
+            You need at least 80% to unlock your certificate.
+            Book a free IRS HR demo to receive expert guidance
+            and strengthen your sponsor compliance knowledge.
+        `;
+
+        certSec.classList.add('hidden');
+
+        // Change button text and action
+        submitBtn.dataset.action = 'book-demo';
+
+        submitBtn.innerHTML = `
+            <i class="fa-regular fa-calendar-check"></i>
+            <span>Book a Demo</span>
+        `;
+    }
+});
+
+        // Live Certificate Renderer (HTML Preview)
+        function renderLiveCertificate() {
+            const name = document.getElementById('certNameInput').value.trim() || 'Your Name Here';
+            const company = document.getElementById('certCompanyInput').value.trim() || 'UK Sponsor Licence Holder';
+            const role = document.getElementById('certRoleInput').value.trim() || 'Authorising Officer';
+
+            const todayStr = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+
+            document.getElementById('certDisplayName').innerText = name;
+            document.getElementById('certDisplayOrg').innerText = `${role} • ${company}`;
+            document.getElementById('certDisplayDate').innerText = todayStr;
+            document.getElementById('certDisplayId').innerText = `ID: ${certUniqueId}`;
+        }
+
+        // High-Res PNG Certificate Export using HTML5 Canvas
+        function downloadCertificatePNG() {
+            const name = document.getElementById('certNameInput').value.trim() || 'Sponsor Compliance Delegate';
+            const company = document.getElementById('certCompanyInput').value.trim() || 'UK Sponsor Licence Holder';
+            const role = document.getElementById('certRoleInput').value.trim() || 'Authorising Officer';
+            const todayStr = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+
+            const canvas = document.getElementById('certCanvas');
+            const ctx = canvas.getContext('2d');
+            const W = canvas.width;
+            const H = canvas.height;
+
+            // Warm Ivory Background
+            ctx.fillStyle = '#FFFFFF';
+            ctx.fillRect(0, 0, W, H);
+
+            // Outer Gold Frame
+            ctx.strokeStyle = '#C9A227';
+            ctx.lineWidth = 14;
+            ctx.strokeRect(36, 36, W - 72, H - 72);
+
+            // Inner Hairline Frame
+            ctx.strokeStyle = '#EAD79B';
+            ctx.lineWidth = 3;
+            ctx.strokeRect(58, 58, W - 116, H - 116);
+
+            // Top Dark Pill Banner
+            ctx.fillStyle = '#141413';
+            ctx.beginPath();
+            ctx.roundRect(W / 2 - 240, 100, 480, 46, 23);
+            ctx.fill();
+
+            ctx.fillStyle = '#D4AF37';
+            ctx.font = 'bold 18px Inter, Arial, sans-serif';
+            ctx.textAlign = 'center';
+            ctx.fillText('IRS HR  •  UK SPONSOR COMPLIANCE ACADEMY', W / 2, 130);
+
+            // Title
+            ctx.fillStyle = '#141413';
+            ctx.font = 'bold 64px Georgia, serif';
+            ctx.fillText('Certificate of Completion', W / 2, 240);
+
+            // Subtitle
+            ctx.fillStyle = '#9E7B16';
+            ctx.font = 'bold 18px Inter, Arial, sans-serif';
+            ctx.fillText('CONTINUING PROFESSIONAL DEVELOPMENT  •  PRACTICAL DIY COURSE', W / 2, 285);
+
+            // Certify Line
+            ctx.fillStyle = '#6B7280';
+            ctx.font = 'italic 22px Georgia, serif';
+            ctx.fillText('This is to certify that', W / 2, 355);
+
+            // Delegate Name
+            ctx.fillStyle = '#141413';
+            ctx.font = 'bold 54px Georgia, serif';
+            ctx.fillText(name, W / 2, 435);
+
+            // Gold Underline
+            ctx.strokeStyle = '#C9A227';
+            ctx.lineWidth = 3;
+            ctx.beginPath();
+            ctx.moveTo(W / 2 - 280, 458);
+            ctx.lineTo(W / 2 + 280, 458);
+            ctx.stroke();
+
+            // Role & Company
+            ctx.fillStyle = '#4B5563';
+            ctx.font = '600 22px Inter, Arial, sans-serif';
+            ctx.fillText(`${role}  •  ${company}`, W / 2, 500);
+
+            // Course Description
+            ctx.fillStyle = '#4B5563';
+            ctx.font = '20px Inter, Arial, sans-serif';
+            ctx.fillText('has successfully completed the practical DIY compliance training and assessment on:', W / 2, 565);
+
+            ctx.fillStyle = '#141413';
+            ctx.font = 'bold 24px Inter, Arial, sans-serif';
+            ctx.fillText('CoS Salary Compliance: The Home Office 1/12th Rule, Treal Care [2026],', W / 2, 610);
+            ctx.fillText('Uneven Rotas (SW 14.3A / SW 14.3B) & Avoiding Common Sponsor Breaches', W / 2, 646);
+
+            // Footer Divider
+            ctx.strokeStyle = '#E5E7EB';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(140, 720);
+            ctx.lineTo(W - 140, 720);
+            ctx.stroke();
+
+            // Left: Date
+            ctx.textAlign = 'left';
+            ctx.fillStyle = '#141413';
+            ctx.font = 'bold 22px Inter, Arial, sans-serif';
+            ctx.fillText(todayStr, 150, 790);
+            ctx.fillStyle = '#9CA3AF';
+            ctx.font = 'bold 14px Inter, Arial, sans-serif';
+            ctx.fillText('DATE AWARDED', 150, 818);
+
+            // Center: CPD Seal
+            ctx.beginPath();
+            ctx.arc(W / 2, 795, 52, 0, Math.PI * 2);
+            ctx.fillStyle = '#FBF6E8';
+            ctx.fill();
+            ctx.lineWidth = 4;
+            ctx.strokeStyle = '#C9A227';
+            ctx.stroke();
+
+            ctx.textAlign = 'center';
+            ctx.fillStyle = '#9E7B16';
+            ctx.font = 'bold 24px Inter, Arial, sans-serif';
+            ctx.fillText('1.5', W / 2, 792);
+            ctx.font = 'bold 13px Inter, Arial, sans-serif';
+            ctx.fillText('CPD HRS', W / 2, 814);
+
+            // Right: Signature & ID
+            ctx.textAlign = 'right';
+            ctx.fillStyle = '#141413';
+            ctx.font = 'italic bold 24px Georgia, serif';
+            ctx.fillText('IRS HR Compliance Advisory', W - 150, 790);
+            ctx.fillStyle = '#9CA3AF';
+            ctx.font = 'bold 14px Inter, Arial, sans-serif';
+            ctx.fillText(`VERIFY ID: ${certUniqueId}  •  IRSHR.CO.UK`, W - 150, 818);
+
+            // Trigger Download
+            const link = document.createElement('a');
+            const safeName = name.replace(/[^a-z0-9]/gi, '_').toLowerCase();
+            link.download = `IRS_HR_Sponsor_Compliance_Certificate_${safeName}.png`;
+            link.href = canvas.toDataURL('image/png');
+            link.click();
+        }
+
+        function resetDemoForm() {
+            document.getElementById('irsDemoForm').reset();
+            document.getElementById('demoSuccessBox').classList.add('hidden');
+            document.getElementById('irsDemoForm').classList.remove('hidden');
+        }
+
+        // Initialise Interactive Practice Lab on Load
+        window.addEventListener('DOMContentLoaded', () => {
+            runPracticeLab();
+        });
+    </script>
+
+</body>
+
+</html>
