@@ -90,6 +90,7 @@
             scroll-behavior: smooth;
         }
 
+        #course-unlock, #course-workspace { scroll-margin-top: 120px; }
         #assessment {
             scroll-margin-top: 120px;
         }
@@ -990,7 +991,29 @@
                 <!-- ========================================================= -->
                 <!-- MODULE 1: THE 1/12TH SALARY RULE & HIDDEN BREACHES        -->
                 <!-- ========================================================= -->
-                <section id="module-1" class="bg-white rounded-2xl shadow-soft border border-gray-200/90 p-7 sm:p-11">
+                <!-- Course registration gate -->
+                <section id="course-unlock" class="rounded-3xl bg-gradient-to-br from-slate-900 to-slate-800 text-white p-6 sm:p-10 shadow-xl">
+                    <div class="text-center mb-8">
+                        <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-brand-gold/20 border border-brand-gold/40 flex items-center justify-center text-brand-gold"><i class="fa-solid fa-lock"></i></div>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-3">Unlock the Full 2026 Course</h2>
+                        <p class="text-slate-300">Access all five interactive modules, the payroll practice lab, final assessment and Certificate of Completion. Free for business owners.</p>
+                    </div>
+                    <form id="unlock-form" class="space-y-5 max-w-md mx-auto" onsubmit="handleUnlock(event)" method="POST" data-email="pc@irslimited.co.uk" action="https://script.google.com/macros/s/AKfycbx04ha0SB2hMvgb7oLzLupCx0i96eMcbznNY2usaDFNmDt3tWSb_DaN1HoyE9l_PLxpIw/exec">
+                    <div><label for="unlock-fullname" class="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Full Name</label>
+                        <input id="unlock-fullname" name="fullname" type="text" required placeholder="John Smith" class="w-full p-4 bg-slate-900/60 border border-slate-600 rounded-xl text-white outline-none focus:ring-2 focus:ring-brand-gold placeholder-slate-500"></div>
+                    <div><label for="unlock-email" class="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Business Email</label>
+                        <input id="unlock-email" name="email" type="email" required placeholder="director@company.co.uk" class="w-full p-4 bg-slate-900/60 border border-slate-600 rounded-xl text-white outline-none focus:ring-2 focus:ring-brand-gold placeholder-slate-500"></div>
+                    <div><label for="unlock-phone" class="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Phone Number</label>
+                        <input id="unlock-phone" name="phone" type="tel" required placeholder="07000 000000" class="w-full p-4 bg-slate-900/60 border border-slate-600 rounded-xl text-white outline-none focus:ring-2 focus:ring-brand-gold placeholder-slate-500"></div>
+                    <div><label for="unlock-employees" class="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Number of Employees</label>
+                        <select id="unlock-employees" name="employees" required class="w-full p-4 bg-slate-900 border border-slate-600 rounded-xl text-white focus:ring-2 focus:ring-brand-gold outline-none"><option value="" disabled selected>Select company size...</option><option value="1-5">1 - 5 Employees</option><option value="1-20">1 - 20 Employees</option><option value="1-50">1 - 50 Employees</option><option value="1-100">1 - 100 Employees</option><option value="1-160">1 - 160 Employees</option><option value="160+">160+ Employees</option></select></div>
+                    <button type="submit" class="w-full py-4 bg-brand-gold hover:bg-brand-gold_bright text-slate-900 font-extrabold text-lg rounded-xl shadow-gold disabled:opacity-50">Unlock Full Access <i class="fa-solid fa-arrow-right ml-2"></i></button>
+                    <p id="unlock-status" role="status" aria-live="polite" class="text-sm text-center text-slate-200"></p>
+                    <p class="text-xs text-slate-400 text-center">By unlocking, you agree to IRS HR's terms and privacy policy regarding communications.</p>
+                    </form>
+                </section>
+
+                <section id="module-1" class="hidden bg-white rounded-2xl shadow-soft border border-gray-200/90 p-7 sm:p-11">
                     <div class="flex flex-wrap items-center justify-between gap-3 pb-6 border-b border-gray-100 mb-8">
                         <div>
                             <span
@@ -2123,12 +2146,49 @@
         // Course State
         const completedModules = new Set();
         let activeModule = 1;
+        let courseUnlocked = false;
+        try { courseUnlocked = sessionStorage.getItem('irsSalaryCourseUnlocked') === 'true'; } catch (e) {}
+
+        async function handleUnlock(event) {
+            event.preventDefault();
+            const form = event.currentTarget;
+            const button = form.querySelector('button[type="submit"]');
+            const status = document.getElementById('unlock-status');
+            if (button.disabled || !form.reportValidity()) return;
+            button.disabled = true;
+            status.textContent = 'Submitting your details...';
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: new URLSearchParams(new FormData(form))
+                });
+                if (!response.ok) throw new Error('Submission failed');
+                const result = await response.json();
+                if (!(result.result === 'success' || result.status === 'success' || result.success === true)) {
+                    throw new Error('Submission not confirmed');
+                }
+                courseUnlocked = true;
+                try { sessionStorage.setItem('irsSalaryCourseUnlocked', 'true'); } catch (e) {}
+                selectModule(1);
+            } catch (error) {
+                status.textContent = 'Unable to confirm your registration. Please try again.';
+                button.disabled = false;
+            }
+        }
         let certUniqueId = `IRSHR-2026-${Math.floor(1000 + Math.random() * 9000)}`;
 
         const formatGBP = (val) => new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP' }).format(val);
 
         // Switch Active Module View
-        function selectModule(num) {
+        function selectModule(num, scroll = true) {
+            document.getElementById('course-unlock').classList.toggle('hidden', courseUnlocked);
+            if (!courseUnlocked) {
+                for (let i = 1; i <= 5; i++) {
+                    document.getElementById(`module-${i}`).classList.add('hidden');
+                }
+                if (scroll) document.getElementById('course-unlock').scrollIntoView({ behavior: 'smooth', block: 'start' });
+                return;
+            }
             activeModule = num;
             for (let i = 1; i <= 5; i++) {
                 const section = document.getElementById(`module-${i}`);
@@ -2151,7 +2211,7 @@
                 }
             }
             // Scroll smoothly to top of course workspace
-            document.getElementById('course-workspace').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            if (scroll) document.getElementById('course-workspace').scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
 
         // Mark Module Complete & Advance
@@ -2503,6 +2563,7 @@
 
         // Initialise Interactive Practice Lab on Load
         window.addEventListener('DOMContentLoaded', () => {
+            selectModule(1, false);
             runPracticeLab();
         });
     </script>
