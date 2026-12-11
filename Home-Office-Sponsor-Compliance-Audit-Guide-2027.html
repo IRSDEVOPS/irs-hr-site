@@ -1320,9 +1320,48 @@
             <!-- Right: Sticky Live Score Dashboard -->
             <div class="lg:col-span-5">
               <div class="lg:sticky lg:top-28 rounded-2xl bg-obsidian-900 text-white p-6 sm:p-8 border border-gold-500/40 space-y-6">
+                <!-- Contact details are required before any score or risk result is shown -->
+                <form id="risk-lead-form" class="space-y-3"  method="POST" data-email="pc@irslimited.co.uk" action="https://script.google.com/macros/s/AKfycbzMEWG2dvzP8zANzuU8vD0RoijSD5x6bL9zUxSXPe4dJG5EcAOGHPx5CgLp1cgCyP_2Jw/exec" onsubmit="submitRiskLead(event)">
+                  <div>
+                    <h4 class="text-base font-bold text-gold-300">Unlock Your Audit Readiness Result</h4>
+                    <p class="text-xs text-gray-300 mt-1">Complete your details below after answering all 10 checkpoints to reveal your score and action plan.</p>
+                  </div>
+                  <div>
+                    <label for="risk-full-name" class="block text-xs font-semibold text-gray-200 mb-1">Full Name</label>
+                    <input id="risk-full-name" name="fullname" type="text" autocomplete="name" required
+                      class="w-full rounded-lg px-3 py-2.5 text-sm text-gray-900 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-gold-400" placeholder="Your full name">
+                  </div>
+                  <div>
+                    <label for="risk-phone" class="block text-xs font-semibold text-gray-200 mb-1">Phone</label>
+                    <input id="risk-phone" name="phone" type="tel" autocomplete="tel" required
+                      class="w-full rounded-lg px-3 py-2.5 text-sm text-gray-900 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-gold-400" placeholder="Your phone number">
+                  </div>
+                  <div>
+                    <label for="risk-email" class="block text-xs font-semibold text-gray-200 mb-1">Email</label>
+                    <input id="risk-email" name="email" type="email" autocomplete="email" required
+                      class="w-full rounded-lg px-3 py-2.5 text-sm text-gray-900 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-gold-400" placeholder="you@example.com">
+                  </div>
+                  <div>
+                    <label for="risk-employees" class="block text-xs font-semibold text-gray-200 mb-1">Number of Employees</label>
+                    <input id="risk-employees" name="employees" type="text" autocomplete="name" required
+                      class="w-full rounded-lg px-3 py-2.5 text-sm text-gray-900 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-gold-400" placeholder="Number of Employees">
+                  </div>
+                  <button type="submit" class="w-full px-5 py-3 rounded-xl bg-gold-500 hover:bg-gold-600 text-obsidian-900 font-bold text-sm transition">
+                    Reveal My Audit Risk Score
+                  </button>
+                  <p id="risk-form-message" class="text-xs text-amber-200" role="status" aria-live="polite"></p>
+                </form>
+
+                <iframe
+    name="riskSheetsFrame"
+    id="riskSheetsFrame"
+    style="display:none;">
+</iframe>
+
+                <div id="risk-results" hidden>
                 <div class="flex items-center justify-between">
-                  <span class="text-xs font-bold uppercase tracking-wider text-gold-300">Live Readiness Score</span>
-                  <span id="risk-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-gold-500/20 text-gold-300 border border-gold-400/40">Select Answers</span>
+                  <span class="text-xs font-bold uppercase tracking-wider text-gold-300">Audit Readiness Score</span>
+                  <span id="risk-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-gold-500/20 text-gold-300 border border-gold-400/40">Your Result</span>
                 </div>
 
                 <div class="flex items-baseline gap-2">
@@ -1344,10 +1383,12 @@
                   <h4 class="text-xs font-bold uppercase tracking-wider text-gold-300">Top Immediate Priorities</h4>
                   <ul id="risk-action-list" class="space-y-2 text-xs sm:text-sm text-gray-200 list-disc pl-4"></ul>
                 </div>
-
+                <br/>
+                <br/>
                 <a href="#assessment" class="block w-full text-center px-5 py-3.5 rounded-xl bg-gold-500 hover:bg-gold-600 text-obsidian-900 font-bold text-sm transition">
                   Fix These Gaps — Book a Free Demo
                 </a>
+                </div><!-- /risk-results -->
               </div>
             </div>
           </div>
@@ -2451,6 +2492,121 @@ function renderChecklist() {
         console.error('Page initialisation error:', err);
       }
     });
+
+    
+function submitRiskLead(event) {
+    event.preventDefault();
+
+    const form = document.getElementById('risk-lead-form');
+    const message = document.getElementById('risk-form-message');
+    const iframe = document.getElementById('riskSheetsFrame');
+
+    if (!form || !form.reportValidity()) return;
+
+    // Validate all 10 audit questions
+    if (Object.keys(riskAnswers).length !== RISK_QUESTIONS.length) {
+        if (message) {
+            message.textContent =
+                'Please answer all 10 audit checkpoints before revealing your result.';
+        }
+
+        const unanswered = RISK_QUESTIONS.find(
+            q => riskAnswers[q.id] === undefined
+        );
+
+        if (unanswered) {
+            document.getElementById(`rq-${unanswered.id}-10`)
+                ?.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'center'
+                });
+        }
+        return;
+    }
+
+    if (!iframe) {
+        if (message) message.textContent =
+            'Submission frame is missing. Please try again.';
+        return;
+    }
+
+    // Prevent duplicate submissions
+    if (form.dataset.submitting === 'true') return;
+
+    form.dataset.submitting = 'true';
+
+    const button = form.querySelector('[type="submit"]');
+
+    if (button) {
+        button.disabled = true;
+        button.textContent = 'Submitting...';
+    }
+
+    if (message) {
+        message.textContent = 'Saving your assessment...';
+    }
+
+    // Calculate score
+    const totalScore = RISK_QUESTIONS.reduce(
+        (sum, q) => sum + Number(riskAnswers[q.id]), 0
+    );
+
+    // Add assessment information as hidden form fields
+  
+
+const extraFields = {
+    score: totalScore,
+
+    ...Object.fromEntries(
+        RISK_QUESTIONS.map((q, index) => [
+            `q${index + 1}`,
+            Number(riskAnswers[q.id]) === 10 ? 'Yes' :
+            Number(riskAnswers[q.id]) === 5 ? 'Partly' : 'No'
+        ])
+    )
+};
+
+
+
+    // Remove old generated fields if present
+    form.querySelectorAll('[data-risk-extra]').forEach(el => el.remove());
+
+    Object.entries(extraFields).forEach(([name, value]) => {
+        const input = document.createElement('input');
+
+        input.type = 'hidden';
+        input.name = name;
+        input.value = value;
+        input.dataset.riskExtra = 'true';
+
+        form.appendChild(input);
+    });
+
+    // Submit using the original HTML action URL
+    form.target = 'riskSheetsFrame';
+
+    // Wait for Apps Script response in hidden iframe
+    iframe.addEventListener('load', function handleResponse() {
+
+        // Reveal results without redirecting the main page
+        riskLeadSubmitted = true;
+
+        form.hidden = true;
+
+        const results = document.getElementById('risk-results');
+
+        if (results) {
+            results.hidden = false;
+        }
+
+        updateRiskDashboard();
+
+    }, { once: true });
+
+    // Native form POST to Google Apps Script
+    HTMLFormElement.prototype.submit.call(form);
+}
+
   </script>
 
 </body>
