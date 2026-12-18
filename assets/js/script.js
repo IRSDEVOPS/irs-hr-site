@@ -599,3 +599,66 @@ if (
 		snowContainer.appendChild(snow);
 	}
 }
+
+
+/* =================================
+   CHRISTMAS SANTA SLEIGH ANIMATION
+================================= */
+
+if (!document.getElementById('christmas-sleigh')) {
+
+    const sleigh = document.createElement('img');
+
+    sleigh.id = 'christmas-sleigh';
+    sleigh.src = 'assets/images/santa-sleigh.gif';
+    sleigh.alt = '';
+    sleigh.setAttribute('aria-hidden', 'true');
+
+    sleigh.style.cssText = `
+        position: fixed;
+        top: 82vh;
+        left: -45vw;
+        width: clamp(160px,128vw, 220px);
+        height: auto;
+        z-index: 99998;
+        pointer-events: none;
+        animation: santaSleighFlight 28s linear infinite;
+        filter: drop-shadow(0 5px 8px rgba(0,0,0,0.2));
+    `;
+
+    document.body.appendChild(sleigh);
+
+    const sleighStyle = document.createElement('style');
+
+    sleighStyle.textContent = `
+       @keyframes santaSleighFlight {
+    0% {
+        transform: translateX(0) translateY(0);
+    }
+
+    50% {
+        transform: translateX(90vw) translateY(-200px);
+    }
+
+    100% {
+        transform: translateX(180vw) translateY(-400px);
+    }
+}
+        @media (max-width: 600px) {
+            #christmas-sleigh {
+                width: 70vw !important;
+                left: -80vw !important;
+                top: 15vh !important;
+                animation-duration: 22s !important;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            #christmas-sleigh {
+                display: none !important;
+            }
+        }
+    `;
+
+    document.head.appendChild(sleighStyle);
+}
