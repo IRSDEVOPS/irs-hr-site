@@ -646,9 +646,9 @@ if (!document.getElementById('christmas-sleigh')) {
 }
         @media (max-width: 600px) {
             #christmas-sleigh {
-                width: 70vw !important;
+                width: 40vw !important;
                 left: -80vw !important;
-                top: 15vh !important;
+                top: 55vh !important;
                 animation-duration: 22s !important;
             }
         }
