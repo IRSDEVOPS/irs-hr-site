@@ -610,7 +610,7 @@ if (!document.getElementById('christmas-sleigh')) {
     const sleigh = document.createElement('img');
 
     sleigh.id = 'christmas-sleigh';
-    sleigh.src = 'assets/images/santa-sleigh.gif';
+    sleigh.src = 'assets/images/santa-sleigh.gif?update=01';
     sleigh.alt = '';
     sleigh.setAttribute('aria-hidden', 'true');
 
